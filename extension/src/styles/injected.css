@@ -1,0 +1,360 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+/* Steam Enhancer — injected styles. Scoped via .se-* class names so we don't fight Steam's CSS. */
+
+#se-fab {
+  position: fixed; right: 14px; bottom: 14px; z-index: 99998;
+  width: 38px; height: 38px; border-radius: 50%;
+  background: linear-gradient(135deg, #66c0f4, #1b2838);
+  color: white; font-weight: 700; font-family: 'Motiva Sans', sans-serif;
+  border: 0; padding: 0; font-size: 13px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+  opacity: 0.55; transition: opacity 0.15s ease, transform 0.15s ease;
+  user-select: none;
+}
+#se-fab:hover, #se-fab:focus-visible { opacity: 1; transform: scale(1.06); }
+
+/* All achievements (store page panel). */
+.se-ach-details { margin: 2px 0 4px; }
+.se-ach-details summary { cursor: pointer; color: #66c0f4; }
+.se-ach-table { border-collapse: collapse; margin-top: 4px; width: 100%; }
+.se-ach-table td { padding: 2px 6px 2px 0; vertical-align: top; font-size: 12px; }
+.se-ach-pct { white-space: nowrap; color: #a4d007; font-variant-numeric: tabular-nums; }
+
+.se-panel {
+  margin: 8px 0 12px; padding: 10px 12px;
+  background: rgba(23, 35, 50, 0.85);
+  border: 1px solid #2a475e;
+  border-radius: 4px;
+  color: #c7d5e0;
+  font: 13px/1.4 'Motiva Sans', Arial, sans-serif;
+}
+.se-panel-h {
+  font-weight: 700; color: #66c0f4; letter-spacing: 0.5px;
+  text-transform: uppercase; font-size: 11px; margin-bottom: 6px;
+  border-bottom: 1px solid #2a475e; padding-bottom: 4px;
+}
+.se-panel-body { display: flex; flex-direction: column; gap: 4px; }
+.se-row { display: block; }
+.se-label { color: #8f98a0; margin-inline-end: 4px; }
+.se-muted { color: #8f98a0; } /* 5:1 on the panel background (was #6c7480, 3.2:1) */
+.se-link { color: #67c1f5 !important; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.se-link:hover { color: #fff !important; }
+
+.se-region {
+  display: inline-block; margin: 0 6px 4px 0;
+  padding: 1px 6px; background: #1b2838; border: 1px solid #2a475e;
+  border-radius: 3px; font-size: 11px;
+}
+
+.se-tag {
+  display: inline-block; padding: 1px 6px; margin-inline-start: 6px;
+  border-radius: 3px; font-size: 10px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.4px; vertical-align: middle;
+}
+.se-tag-info    { background: #316282; color: #fff; }
+.se-tag-good    { background: #5c7e10; color: #fff; }
+.se-tag-owned   { background: #5c7e10; color: #fff; }
+.se-tag-wish    { background: #8a5d14; color: #fff; }
+.se-tag-ignored { background: #6e2727; color: #fff; }
+
+.se-owned { outline: 1px solid #5c7e10; }
+.se-wishlisted { outline: 1px solid #b07a1f; }
+.se-ignored { opacity: 0.45; }
+
+.se-row-tag {
+  font-size: 10px; color: #8f98a0; margin-top: 2px;
+}
+.se-row-tag-match { color: #a4d007; font-weight: 700; }
+
+.se-proton-platinum { color: #b0c4de !important; }
+.se-proton-gold     { color: #cfb53b !important; }
+.se-proton-silver   { color: #c0c0c0 !important; }
+.se-proton-bronze   { color: #cd7f32 !important; }
+.se-proton-borked   { color: #ff5555 !important; }
+
+.se-toolbar {
+  margin: 8px 0; padding: 8px 10px;
+  background: rgba(23, 35, 50, 0.9); border: 1px solid #2a475e; border-radius: 4px;
+  display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  color: #c7d5e0; font: 13px 'Motiva Sans', Arial, sans-serif;
+}
+.se-btn {
+  /* Darker than Steam's own blue so the white label reaches ~4.4:1 or better (was 2:1 at the top). */
+  background: linear-gradient(to bottom, #3b7fac 5%, #2c6283 95%);
+  color: #fff; border: 0; padding: 4px 10px; border-radius: 2px;
+  cursor: pointer; font-size: 12px; font-weight: 600;
+}
+.se-btn:hover { background: linear-gradient(to bottom, #468fc0 5%, #347199 95%); }
+/* Keyboard focus is visible on everything we add. */
+.se-btn:focus-visible, .se-link:focus-visible, .se-input:focus-visible, #se-fab:focus-visible,
+.se-ach-details summary:focus-visible, .se-wl-table a:focus-visible { outline: 2px solid #66c0f4; outline-offset: 2px; }
+
+.se-market-net {
+  font-size: 10px; color: #8f98a0; margin-top: 2px;
+}
+.se-quicksell { margin-top: 8px; display: inline-block; }
+
+.se-notes {
+  width: 100%; box-sizing: border-box; background: #0d1620; color: #c7d5e0;
+  border: 1px solid #2a475e; border-radius: 2px; padding: 6px 8px;
+  font: 12px/1.4 'Motiva Sans', Arial, sans-serif; resize: vertical; margin-top: 4px;
+}
+
+.se-hide-btn {
+  position: absolute; top: 4px; right: 4px;
+  width: 18px; height: 18px; border-radius: 50%; border: 0;
+  background: rgba(110,39,39,0.85); color: white; cursor: pointer;
+  font-size: 10px; line-height: 18px; padding: 0;
+  opacity: 0; transition: opacity 0.15s;
+}
+.search_result_row:hover .se-hide-btn,
+.tab_item:hover .se-hide-btn { opacity: 1; }
+
+.se-input {
+  background: #0d1620; color: #c7d5e0; border: 1px solid #2a475e;
+  border-radius: 2px; padding: 4px 6px; font: 12px 'Motiva Sans', Arial, sans-serif;
+}
+.se-input-cur { width: 50px; text-transform: uppercase; }
+
+.se-tile-price {
+  position: absolute; left: 2px; bottom: 2px;
+  background: rgba(0,0,0,0.75); color: #a4d007;
+  font-size: 10px; padding: 1px 4px; border-radius: 2px; pointer-events: none;
+}
+
+.se-quote-popup {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  font-size: 12px !important;
+}
+
+.se-modal {
+  position: fixed; inset: 0; z-index: 100000;
+  background: rgba(0,0,0,0.7); display: flex;
+  align-items: center; justify-content: center;
+}
+.se-modal-box {
+  width: min(520px, 90vw); background: #1b2838; color: #c7d5e0;
+  border: 1px solid #2a475e; border-radius: 4px; padding: 20px;
+  font: 14px/1.5 'Motiva Sans', Arial, sans-serif;
+  max-height: 85vh; overflow: auto; /* the 1.5.0 list is long on small screens */
+  text-align: start; /* follows dir (Hebrew modals are rtl) */
+}
+.se-modal-h {
+  color: #66c0f4; font-weight: 700; font-size: 18px;
+  margin-bottom: 12px; border-bottom: 1px solid #2a475e; padding-bottom: 8px;
+}
+.se-modal-body p { margin: 0 0 8px; }
+.se-modal-body ul { margin: 0 0 12px; padding-inline-start: 20px; }
+.se-modal-body li { margin-bottom: 4px; }
+.se-modal-foot { text-align: end; }
+
+.se-hold-overlay {
+  display: inline-block; position: relative;
+  padding: 10px 20px; background: #b07a1f; color: white;
+  border-radius: 2px; cursor: pointer; user-select: none; font-weight: 600;
+  overflow: hidden;
+}
+.se-hold-overlay::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 0; background: rgba(92,126,16,0.55); transition: none;
+}
+.se-hold-overlay.se-holding::before {
+  width: 100%; transition: width 2s linear;
+}
+
+.se-select-checkbox {
+  position: absolute; top: 2px; left: 2px; z-index: 5;
+  width: 16px; height: 16px; accent-color: #a4d007; cursor: pointer;
+}
+
+.se-trade-table {
+  width: 100%; border-collapse: collapse; margin: 4px 0 8px;
+  font: 12px/1.4 'Motiva Sans', Arial, sans-serif;
+}
+.se-trade-table caption {
+  text-align: start; color: #8f98a0; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 0.4px; padding-bottom: 2px;
+}
+.se-trade-table td {
+  border-top: 1px solid #2a475e; padding: 2px 4px;
+}
+.se-trade-name { color: #c7d5e0; }
+.se-trade-value { color: #a4d007; text-align: end; white-space: nowrap; }
+
+.se-review-filters { margin: 8px 0 12px; }
+.se-review-list { list-style: none; margin: 6px 0 0; padding: 0; }
+.se-review-item { padding-block: 6px; border-block-start: 1px solid rgba(255, 255, 255, 0.08); }
+.se-review-item .se-quote { margin-block: 3px; }
+.se-quote {
+  border-left: 2px solid #2a475e; margin: 4px 0; padding: 4px 0 4px 10px;
+  color: #c7d5e0; font-style: italic; font-size: 12px; line-height: 1.5;
+}
+
+.se-onboard-steps { display: flex; flex-direction: column; gap: 10px; margin: 8px 0; }
+.se-onboard-step { display: flex; gap: 8px; align-items: flex-start; }
+.se-onboard-step .se-onboard-icon { font-size: 18px; }
+
+/* Wishlist panel (1.5.0) */
+.se-wl-panel { max-width: 1100px; margin: 12px auto; }
+/* Market Beta item page: tools float beside the React page. */
+.se-market-float {
+  position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(460px, calc(100vw - 100px));
+  max-height: 70vh; overflow: auto; box-shadow: 0 4px 14px rgba(0,0,0,.5);
+  background: #16202d; /* opaque: it floats over the page */
+}
+/* Library on Steam's React games page: floats beside the page, not inside it. */
+.se-library-float {
+  position: fixed; left: 16px; bottom: 16px; z-index: 9999; max-width: min(560px, calc(100vw - 100px));
+  background: #16202d; border: 1px solid #2a475e; border-radius: 4px; padding: 6px 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.5);
+}
+.se-wl-panel .se-panel-h { display: flex; align-items: center; gap: 6px; }
+.se-wl-toggle { padding: 0 6px; font-size: 11px; }
+.se-wl-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 4px 0; }
+.se-wl-status:empty { display: none; }
+.se-wl-check { display: inline-flex; align-items: center; gap: 2px; cursor: pointer; }
+.se-wl-table-wrap { max-height: 70vh; overflow: auto; }
+.se-wl-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.se-wl-table th {
+  position: sticky; top: 0; background: #1b2838; color: #8f98a0;
+  text-align: start; font-weight: 600; padding: 4px 6px; border-bottom: 1px solid #2a475e;
+}
+.se-wl-table td { padding: 3px 6px; border-top: 1px solid #22394d; white-space: nowrap; }
+/* Numbers like +19% / -72% keep their sign on the right side in RTL UIs. */
+.se-wl-table td, .se-wl-table .se-tag, .se-wl-summary .se-tag { unicode-bidi: plaintext; }
+.se-wl-table td:first-child { white-space: normal; }
+.se-wl-table tr.se-wl-hit td { background: rgba(92, 126, 16, 0.18); }
+.se-wl-more { margin-top: 6px; }
+.se-wl-more:empty { display: none; }
+
+/* Price chart (1.5.0) */
+.se-chart { margin: 4px 0; max-width: 460px; }
+.se-chart-ranges { display: flex; gap: 4px; margin-bottom: 4px; }
+.se-chart-range { padding: 1px 8px; font-size: 11px; opacity: 0.7; }
+.se-chart-range.se-active { opacity: 1; }
+.se-chart-svg { width: 100%; height: auto; display: block; background: #0d1620; border-radius: 3px; }
+/* Axis labels are positioned for left-to-right; in an RTL panel (Hebrew)
+   text-anchor flips and the edge labels were cut off. */
+.se-chart-plot { direction: ltr; }
+
+/* Hebrew/Arabic/Persian UI (common.js sets .se-ui-rtl on <html>): our own
+   blocks read right to left. In Steam's LTR page, a Hebrew row like
+   "DLC בבעלותך: 0 / 1" otherwise came out as "DLC 1 / 0 :בבעלותך". */
+.se-ui-rtl .se-panel, .se-ui-rtl .se-toolbar, .se-ui-rtl .se-library-float { direction: rtl; text-align: start; }
+.se-chart-line { fill: none; stroke: #66c0f4; stroke-width: 1.5; }
+.se-chart-low { stroke: #a4d007; stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.8; }
+.se-chart-cross { stroke: #8f98a0; stroke-width: 1; }
+.se-chart-dot { fill: #fff; }
+.se-chart-axis { fill: #8f98a0; font-size: 9px; }
+.se-chart-tip { font-size: 11px; color: #c7d5e0; margin-top: 2px; unicode-bidi: plaintext; }
+.se-chart-note { font-size: 11px; }
+
+/* Regional prices (1.5.0) */
+.se-region-table { border-collapse: collapse; font-size: 12px; margin: 2px 0; }
+.se-region-table td { padding: 1px 8px 1px 0; white-space: nowrap; unicode-bidi: plaintext; }
+.se-region-table .se-tag { unicode-bidi: plaintext; }
+.se-region-mine td { color: #66c0f4; font-weight: 600; }
+
+/* Market Pro (1.5.0) */
+.se-btn-danger { background: linear-gradient(to bottom, #ad4848 5%, #7a3434 95%); }
+.se-btn-danger:hover { background: linear-gradient(to bottom, #bd5555 5%, #8c4040 95%); }
+.se-qs { margin-top: 6px; }
+.se-item-note { display: block; width: 100%; box-sizing: border-box; margin-top: 8px; font: 12px/1.4 'Motiva Sans', Arial, sans-serif; resize: vertical; }
+.se-qs-out > div { margin: 4px 0; }
+.se-ml-check { margin: 0 6px 0 4px; vertical-align: middle; }
+.se-ml-tag { margin-inline-start: 6px; }
+
+/* Achievement progress bar (1.5.0) */
+.se-progress { display: inline-block; width: 90px; height: 6px; background: #0d1620; border-radius: 3px; vertical-align: middle; overflow: hidden; margin-inline-end: 4px; }
+.se-progress > span { display: block; height: 100%; background: #66c0f4; }
+
+/* "Steam changed this page" note (src/lib/health.js): bottom right, above the SE badge. */
+.se-health-note {
+  position: fixed; right: 16px; bottom: 70px; z-index: 10000; max-width: min(420px, calc(100vw - 32px));
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px;
+  background: #16202d; color: #c7d5e0; border: 1px solid #b07a1f; border-radius: 4px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.5); font: 12px/1.4 'Motiva Sans', Arial, sans-serif;
+}
+.se-health-note span { flex: 1 1 100%; }
+
+/* Sell desk: the price calculator above the inventory. */
+#se-desk { max-height: 70vh; overflow: auto; }
+.se-desk-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.se-desk-h { margin: 0; font-size: 16px; color: #fff; }
+.se-desk-row {
+  display: grid; grid-template-columns: 62px minmax(160px, 1.4fr) minmax(210px, 1fr) minmax(150px, 0.9fr);
+  gap: 6px 12px; padding: 10px 0; border-top: 1px solid #2a475e; align-items: start;
+}
+.se-desk-img { width: 62px; height: 62px; background: #1b2838; border-radius: 3px; display: block; }
+.se-desk-name strong { color: #fff; overflow-wrap: anywhere; }
+.se-desk-fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.se-desk-fields select { min-width: 0; flex: 0 1 auto; }
+.se-desk-fields label { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.se-desk-amount, .se-desk-price { width: 96px; }
+.se-desk-get { color: #b8dc3c; font-weight: 700; font-size: 15px; }
+.se-desk-warn { color: #ffc76b; }
+.se-desk-actions { grid-column: 2 / -1; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.se-btn:disabled { opacity: 0.5; cursor: default; }
+.se-desk-total { position: sticky; bottom: -10px; background: #172332; padding: 10px 0; border-top: 1px solid #66c0f4; font-weight: 700; }
+@media (max-width: 900px) { .se-desk-row { grid-template-columns: 62px 1fr; } .se-desk-fields, .se-desk-result { grid-column: 2; } }
+
+/* Hold before confirming a trade. */
+.se-hold { margin: 8px 0; }
+.se-hold-overlay { border: 0; font: inherit; font-weight: 600; background: #8a5d12; }
+.se-hold-overlay:focus-visible { outline: 2px solid #66c0f4; outline-offset: 2px; }
+.se-hold-locked { opacity: 0.35; pointer-events: none; }
+.se-trade-changed { background: #4a3410; border: 1px solid #ffc76b; border-radius: 3px; padding: 8px 10px; margin-bottom: 8px; color: #fff; }
+.se-trade-changed ul { margin: 4px 0 8px; padding-inline-start: 20px; }
+@media (prefers-reduced-motion: reduce) { .se-hold-overlay.se-holding::before { transition: none; } }
+.se-btn-quiet { background: #2a3f5a; }
+
+/* 2.0.0: wishlist drops, library insights, market ledger, trade hold, compact mode */
+.se-wl-drops { margin: 6px 0; padding: 6px 10px; border-inline-start: 3px solid #a4d007; background: #1d2b3a; }
+.se-wl-drops ul { margin: 4px 0 0; padding-inline-start: 18px; }
+.se-wl-drops a { color: #8fd0f7; }
+.se-library-insights {
+  position: fixed; inset-inline-start: 16px; bottom: 64px; z-index: 9999; width: min(560px, calc(100vw - 32px)); max-height: 70vh; overflow: auto;
+  background: #16202d; border: 1px solid #2a475e; border-radius: 4px; padding: 10px 14px; box-shadow: 0 4px 14px rgba(0,0,0,.5);
+}
+.se-library-insights .se-panel-h { display: flex; justify-content: space-between; align-items: center; }
+.se-library-insights h3, .se-ledger h3 { margin: 10px 0 4px; font-size: 12px; color: #66c0f4; text-transform: uppercase; letter-spacing: .4px; }
+.se-lib-list { margin: 4px 0; padding-inline-start: 18px; max-height: 160px; overflow: auto; }
+.se-lib-list a, .se-ledger a { color: #8fd0f7; }
+.se-lib-bars { list-style: none; margin: 0; padding: 0; }
+.se-lib-bars li { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; margin: 3px 0; font-size: 12px; }
+.se-lib-bar-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.se-lib-bar { display: block; height: 8px; background: #22394d; border-radius: 2px; }
+.se-lib-bar > span { display: block; height: 100%; background: #66c0f4; border-radius: 2px; }
+.se-lib-bar-val { color: #a8b4bf; white-space: nowrap; }
+.se-ledger { margin: 8px 0; }
+.se-ledger-sum { font-weight: 600; }
+.se-ledger-table { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 6px; }
+.se-ledger-table th, .se-ledger-table td { padding: 3px 6px; border-bottom: 1px solid #22394d; text-align: start; }
+.se-ledger-table thead th { color: #a8b4bf; font-weight: 600; }
+.se-ledger summary { cursor: pointer; color: #8fd0f7; margin: 4px 0; }
+.se-good { color: #a4d007; }
+.se-bad { color: #ff8f8f; }
+.se-compact .se-panel { padding: 4px 8px !important; font-size: 12px; }
+.se-compact .se-toolbar { gap: 4px !important; padding: 2px 4px !important; }
+.se-compact .se-btn { padding: 1px 6px !important; font-size: 11px !important; }
+.se-compact .se-panel-h { font-size: 12px; margin-bottom: 2px; }
+
+/* Trade offer: both sides side by side (items, known value, hold days) */
+.se-trade-sides { width: 100%; border-collapse: collapse; margin: 4px 0 8px; font: 12px/1.4 'Motiva Sans', Arial, sans-serif; }
+.se-trade-sides th, .se-trade-sides td { padding: 3px 6px; border-top: 1px solid #2a475e; text-align: start; }
+.se-trade-sides th[scope="col"] { color: #8f98a0; font-size: 10px; text-transform: uppercase; letter-spacing: 0.4px; border-top: 0; }
+.se-trade-sides th[scope="row"] { color: #8f98a0; font-weight: normal; white-space: nowrap; }
+.se-trade-sides th[scope="row"]::first-letter { text-transform: uppercase; }
+.se-trade-sides td { color: #c7d5e0; }
+
+/* Store page: recent vs all-time reviews */
+.se-mini-table { border-collapse: collapse; margin: 2px 0 4px; font-size: 12px; }
+.se-mini-table caption { text-align: start; padding-bottom: 2px; }
+.se-mini-table th, .se-mini-table td { padding-block: 2px; padding-inline: 0 10px; text-align: start; vertical-align: top; }
+.se-mini-table th { color: #8f98a0; font-weight: normal; font-size: 11px; }
+
+/* Library backlog board */
+.se-btn[aria-pressed="true"] { outline: 2px solid #66c0f4; outline-offset: -2px; }
+.se-lib-mark { margin-inline-start: 6px; padding: 0 4px; font-size: 11px; }
+.se-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

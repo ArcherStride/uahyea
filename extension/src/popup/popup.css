@@ -1,0 +1,57 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+html, body {
+  margin: 0; padding: 0; width: 320px;
+  background: #1b2838; color: #c7d5e0;
+  font: 13px 'Segoe UI', system-ui, sans-serif;
+}
+header {
+  display: flex; gap: 10px; align-items: center;
+  padding: 12px; border-bottom: 1px solid #2a475e;
+  background: linear-gradient(180deg, #2a475e, #1b2838);
+}
+header h1 { margin: 0; font-size: 14px; color: #fff; }
+header p { margin: 0; font-size: 11px; color: #8f98a0; }
+
+section { padding: 10px 12px; border-bottom: 1px solid #2a475e; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+button {
+  background: linear-gradient(to bottom, #3b7fac 5%, #2c6283 95%);
+  color: white; border: 0; padding: 6px 8px; border-radius: 2px; cursor: pointer;
+  font-size: 12px; font-weight: 600;
+}
+button:hover { background: linear-gradient(to bottom, #468fc0 5%, #347199 95%); }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #66c0f4; outline-offset: 2px; }
+
+.toggles { display: flex; flex-direction: column; gap: 6px; }
+.toggles label { display: flex; gap: 8px; align-items: center; cursor: pointer; font-size: 12px; }
+.toggles input { accent-color: #67c1f5; }
+
+.alerts h2 { margin: 0 0 6px; font-size: 11px; color: #8f98a0; text-transform: uppercase; letter-spacing: 0.5px; }
+.alerts ul { list-style: none; margin: 0; padding: 0; max-height: 180px; overflow: auto; }
+.alerts li { display: flex; gap: 6px; padding: 4px 2px; border-bottom: 1px solid #22394d; cursor: default; }
+.alerts li.link { cursor: pointer; }
+.alerts li.link:hover { background: #22394d; }
+.alerts li.unread .a-title { color: #a4d007; }
+.alerts .a-body { flex: 1; min-width: 0; }
+.alerts .a-title { font-weight: 600; font-size: 12px; }
+.alerts .a-msg { font-size: 11px; color: #8f98a0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.alerts .a-title, .alerts .a-msg { unicode-bidi: plaintext; text-align: start; }
+.alerts .a-age { font-size: 11px; color: #8f98a0; white-space: nowrap; }
+
+footer { display: flex; gap: 6px; padding: 10px 12px; }
+footer button { flex: 1; }
+
+.report { margin: 0; padding: 6px 12px 10px; text-align: center; font-size: 11px; }
+.report a { color: #8f98a0; }
+.report a:hover { color: #66c0f4; }
+.report + .report { padding-top: 0; }
+.report.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; }
+a { color: #8fd0f7; }
+
+.update { background: #1f3a52; }
+.update-h { display: flex; align-items: center; gap: 6px; }
+.update h2 { flex: 1; margin: 0; font-size: 13px; color: #fff; }
+.update ul { margin: 6px 0; padding-inline-start: 18px; font-size: 12px; }
+.update li { margin: 3px 0; }
+button.icon { background: transparent; padding: 0 6px; font-size: 16px; line-height: 1; color: #c7d5e0; }
+button.icon:hover { background: #2a475e; }

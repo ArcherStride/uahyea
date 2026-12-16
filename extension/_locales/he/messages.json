@@ -1,0 +1,1814 @@
+{
+  "reviewSampleLabel": {
+    "message": "סינון מדגם של ביקורות:"
+  },
+  "reviewSampleCount": {
+    "message": "{0} מתוך {1} ביקורות במדגם מתאימות (המועילות ביותר, כל השפות; השפה שלכם קודם)."
+  },
+  "reviewRecLabel": {
+    "message": "המלצה"
+  },
+  "reviewSampleNone": {
+    "message": "אף ביקורת במדגם לא מתאימה."
+  },
+  "reviewSampleUnavailable": {
+    "message": "Steam לא החזיר ביקורות למשחק הזה."
+  },
+  "reviewReadFull": {
+    "message": "לביקורת המלאה"
+  },
+  "reviewUp": {
+    "message": "מומלץ"
+  },
+  "reviewDown": {
+    "message": "לא מומלץ"
+  },
+  "reviewMeta": {
+    "message": "{0} שעות · {1} מילים · {2} מצאו אותה מועילה"
+  },
+  "perHour": {
+    "message": "מחיר לשעה"
+  },
+  "perHourOwn": {
+    "message": "לפי {0} השעות שלכם"
+  },
+  "perHourReviews": {
+    "message": "לפי חציון של {0} שעות אצל {1} מבקרים"
+  },
+  "perHourReviewsShort": {
+    "message": "לפי חציון המבקרים, {0} שעות"
+  },
+  "opt_showPricePerHour": {
+    "message": "מחיר לשעה בדפי החנות (השעות שלכם, אחרת חציון המבקרים)"
+  },
+  "opt_showReviewCompare": {
+    "message": "ביקורות אחרונות ושל כל הזמנים זו לצד זו"
+  },
+  "reviewsCompare": {
+    "message": "ביקורות: אחרונות מול כל הזמנים"
+  },
+  "reviewsRecent": {
+    "message": "אחרונות"
+  },
+  "reviewsAllTime": {
+    "message": "כל הזמנים"
+  },
+  "reviewsRecentBetter": {
+    "message": "הביקורות האחרונות טובות ב-{0} נקודות"
+  },
+  "reviewsRecentWorse": {
+    "message": "הביקורות האחרונות גרועות ב-{0} נקודות"
+  },
+  "wlSortLow": {
+    "message": "המחיר הנמוך ביותר שנראה"
+  },
+  "wlSortPerHour": {
+    "message": "מחיר לשעה"
+  },
+  "wlColPerHour": {
+    "message": "לשעה"
+  },
+  "wlPerHourUnknown": {
+    "message": "פתחו את דף החנות של המשחק פעם אחת כדי ללמוד את השעות"
+  },
+  "notifWishlistDigest": {
+    "message": "{0} מבצעים ברשימת המשאלות"
+  },
+  "notifAndMore": {
+    "message": "ועוד {0} ברשימת המשאלות"
+  },
+  "libFinishedN": {
+    "message": "הושלמו: {0}"
+  },
+  "libSkipN": {
+    "message": "הונחו בצד: {0}"
+  },
+  "libSortLabel": {
+    "message": "מיון הרשימה"
+  },
+  "libSortName": {
+    "message": "לפי שם"
+  },
+  "libSortHours": {
+    "message": "לפי שעות משחק"
+  },
+  "libSortLast": {
+    "message": "לפי מועד המשחק האחרון"
+  },
+  "libMarkFor": {
+    "message": "סימון {0}"
+  },
+  "libMarkNone": {
+    "message": "בלי סימון"
+  },
+  "libMarkFinished": {
+    "message": "הושלם"
+  },
+  "libMarkSkip": {
+    "message": "הונח בצד"
+  },
+  "libBucketEmpty": {
+    "message": "אין כאן כלום."
+  },
+  "optSecShortcuts": {
+    "message": "קיצורי מקלדת"
+  },
+  "optShortcutNone": {
+    "message": "לא הוגדר"
+  },
+  "optShortcutChange": {
+    "message": "שינוי קיצורים"
+  },
+  "cmdTogglePanel": {
+    "message": "הצגה או הסתרה של לוח Steam Enhancer בלשונית Steam הזו"
+  },
+  "cmdOpenWishlist": {
+    "message": "פתיחת רשימת המשאלות ב-Steam"
+  },
+  "cmdOpenItad": {
+    "message": "חיפוש המשחק הזה ב-IsThereAnyDeal"
+  },
+  "tradeHoldDays": {
+    "message": "{0} ימים"
+  },
+  "tradeHoldOneDay": {
+    "message": "יום אחד"
+  },
+  "tradeHoldNone": {
+    "message": "אין"
+  },
+  "whatsNewLink": {
+    "message": "מה חדש"
+  },
+  "wnTitle": {
+    "message": "מה חדש ב-Steam Enhancer {0}"
+  },
+  "wnWelcomeTitle": {
+    "message": "ברוכים הבאים ל-Steam Enhancer"
+  },
+  "wnUpdatedFrom": {
+    "message": "עודכן מ-{0}"
+  },
+  "wnWelcomeBody": {
+    "message": "פתחו דף כלשהו ב-Steam: הכלים מופיעים מעצמם. מחירים מחנויות אחרות דורשים מפתח חינמי, שאפשר להוסיף בהגדרות בכל זמן."
+  },
+  "wnOpenSettings": {
+    "message": "פתיחת ההגדרות"
+  },
+  "wnNewHeading": {
+    "message": "חדש"
+  },
+  "wnChangedHeading": {
+    "message": "השתנה"
+  },
+  "wnFixedHeading": {
+    "message": "תוקן"
+  },
+  "wnFullHistory": {
+    "message": "היסטוריית הגרסאות המלאה"
+  },
+  "wnNewDesk": {
+    "message": "שולחן מכירה במלאי: כמה הקונה משלם, העמלה וכמה תקבלו, החל מכמות 1. הוא רק מחשב; מוכרים בחלון של Steam."
+  },
+  "wnNewTrade": {
+    "message": "הצעות טרייד מראות מה השתנה מאז שהסתכלתם, גם פריט שהוחלף בעותק אחר עם אותו שם, ושינוי נועל שוב את כפתור האישור."
+  },
+  "wnNewWishlist": {
+    "message": "רשימת משאלות: מה הוזל מאז הביקור הקודם, וסינון לפי הנחה מינימלית."
+  },
+  "wnNewLedger": {
+    "message": "יומן שוק: השורות של היסטוריית השוק שלכם שפתחתם מסוכמות לפי פריט ולפי חודש, עם עמלות וייצוא CSV. נשמר רק בדפדפן הזה."
+  },
+  "wnNewLibrary": {
+    "message": "תובנות ספרייה עם מפתח Steam משלכם: משחקים שמחכים, הכי משוחקים, מה לשחק הבא וייצוא CSV."
+  },
+  "wnNewHold": {
+    "message": "הצעות טרייד מראות כמה ימים Steam יעכב את הפריטים."
+  },
+  "wnNewCompact": {
+    "message": "מצב קומפקטי לחלוניות וסרגלים קטנים יותר (הגדרות, מתקדם)."
+  },
+  "wnNewBrowsers": {
+    "message": "חבילות ל-Firefox ול-Edge לצד Chrome."
+  },
+  "wnChangedKeys": {
+    "message": "מפתחות API נשארים בדפדפן הזה ולא נכנסים לגיבוי אלא אם מסמנים."
+  },
+  "wnChangedTargets": {
+    "message": "מחירי יעד זוכרים את המטבע, ויעד במטבע אחר מושהה במקום להיות מושווה כמספר."
+  },
+  "wnChangedPacing": {
+    "message": "בקשות לשירותים העמוסים ממתינות זו לזו, ונעצרות כש-Steam מבקש להאט."
+  },
+  "wnChangedValue": {
+    "message": "שווי המלאי והספרייה הוא סכום של מחירים אמיתיים (\"תומחרו 37 מתוך 412\"), לא הערכה."
+  },
+  "wnFixedUnknown": {
+    "message": "פריט בלי מחיר שוק מוצג כ\"לא ידוע\" ולא מקבל סכום."
+  },
+  "wnFixedFees": {
+    "message": "העמלות לפי הארנק שבעמוד. בלי הנתונים שלו לא מוצג סכום נטו."
+  },
+  "wnFixedUndercut": {
+    "message": "כלי העקיפה כבר לא מתבלבל עם ההצעה או הזמנת הקנייה שלכם."
+  },
+  "popupUpdated": {
+    "message": "עודכן לגרסה {0}"
+  },
+  "popupCloseSummary": {
+    "message": "סגירת תקציר העדכון"
+  },
+  "popupSum1": {
+    "message": "שולחן מכירה: רואים כמה תקבלו לפני שמוכרים. התוסף לא מציע שום דבר למכירה."
+  },
+  "popupSum2": {
+    "message": "הצעות טרייד: מה השתנה מאז שהסתכלתם, וימי עיכוב."
+  },
+  "popupSum3": {
+    "message": "מה הוזל ברשימת המשאלות מאז הביקור הקודם, יומן שוק, תובנות ספרייה."
+  },
+  "popupSum4": {
+    "message": "מפתחות API נשארים עכשיו בדפדפן הזה."
+  },
+  "wlMinDiscount": {
+    "message": "הנחה מינ׳ %"
+  },
+  "wlDropsTitle": {
+    "message": "{0} הוזלו מאז הביקור ב-{1}:"
+  },
+  "wlDropsNone": {
+    "message": "שום דבר לא הוזל מאז הביקור ב-{0}."
+  },
+  "libInsights": {
+    "message": "תובנות"
+  },
+  "libHours": {
+    "message": "{0} ש׳"
+  },
+  "libNeverPlayed": {
+    "message": "לא שוחק"
+  },
+  "libAndMore": {
+    "message": "ועוד {0}"
+  },
+  "libNeverN": {
+    "message": "לא שוחקו: {0}"
+  },
+  "libUnderHourN": {
+    "message": "פחות משעה: {0}"
+  },
+  "libThisYearN": {
+    "message": "שוחקו השנה: {0}"
+  },
+  "libBacklog": {
+    "message": "משחקים שמחכים"
+  },
+  "libMostPlayed": {
+    "message": "הכי משוחקים"
+  },
+  "libPlayNext": {
+    "message": "מה לשחק הבא"
+  },
+  "libPlayNextHint": {
+    "message": "משחקים עם פחות משעה, אלה שנגעתם בהם לאחרונה קודם."
+  },
+  "closeWord": {
+    "message": "סגירה"
+  },
+  "ledgerTitle": {
+    "message": "יומן שוק"
+  },
+  "ledgerSummary": {
+    "message": "{0} שורות מההיסטוריה שלכם נראו בדפדפן הזה · נקנה {1} · נמכר {2} · עמלות {3} · תוצאה {4}"
+  },
+  "ledgerHint": {
+    "message": "נספרות רק שורות שפתחתם בלשונית \"היסטוריית השוק שלי\" של Steam. \"נמכר\" הוא מה שהקונים שילמו; העמלות לפי השיעור הרגיל של הארנק הזה."
+  },
+  "ledgerOtherCurrency": {
+    "message": "שורות ב-{0} נשמרות אבל לא נכנסות לסכומים האלה."
+  },
+  "ledgerForget": {
+    "message": "מחיקת היומן"
+  },
+  "ledgerForgetConfirm": {
+    "message": "למחוק את יומן השוק שנשמר בדפדפן הזה? ההיסטוריה שלכם ב-Steam לא משתנה."
+  },
+  "ledgerDetails": {
+    "message": "לפי חודש ולפי פריט"
+  },
+  "ledgerByMonth": {
+    "message": "לפי חודש"
+  },
+  "ledgerByItem": {
+    "message": "לפי פריט"
+  },
+  "ledgerMonth": {
+    "message": "חודש"
+  },
+  "ledgerItem": {
+    "message": "פריט"
+  },
+  "ledgerBought": {
+    "message": "נקנה"
+  },
+  "ledgerSold": {
+    "message": "נמכר"
+  },
+  "ledgerFees": {
+    "message": "עמלות"
+  },
+  "ledgerNet": {
+    "message": "תוצאה"
+  },
+  "tradeHoldTitle": {
+    "message": "עיכוב טרייד"
+  },
+  "opt_showMarketLedger": {
+    "message": "יומן שוק מהיסטוריית השוק שלכם (בדפדפן הזה)"
+  },
+  "opt_showLibraryInsights": {
+    "message": "תובנות ספרייה (דורש מפתח Steam Web API משלכם)"
+  },
+  "opt_compactMode": {
+    "message": "מצב קומפקטי: חלוניות וסרגלים קטנים יותר בדפי Steam"
+  },
+  "extName": {
+    "message": "Steam Enhancer"
+  },
+  "extDesc": {
+    "message": "מחירי Steam ברורים: היסטוריית מחירים, מחירים אזוריים, טבלת משאלות, עמלות שוק ושינויים בהצעות טרייד."
+  },
+  "panelTitle": {
+    "message": "Steam Enhancer"
+  },
+  "lowestNow": {
+    "message": "הנמוך ביותר כעת:"
+  },
+  "historicalLow": {
+    "message": "שפל היסטורי:"
+  },
+  "viewOnItad": {
+    "message": "צפה ב-ITAD"
+  },
+  "playingNow": {
+    "message": "משחקים כרגע:"
+  },
+  "achievements": {
+    "message": "הישגים:"
+  },
+  "dlcOwned": {
+    "message": "DLC בבעלותך:"
+  },
+  "regional": {
+    "message": "אזורי:"
+  },
+  "reviews": {
+    "message": "ביקורות:"
+  },
+  "cards": {
+    "message": "קלפים:"
+  },
+  "links": {
+    "message": "קישורים:"
+  },
+  "community": {
+    "message": "קהילה:"
+  },
+  "addToWaitlist": {
+    "message": "הוסף לרשימת המתנה ב-ITAD"
+  },
+  "yourNotes": {
+    "message": "ההערות שלך:"
+  },
+  "notesPlaceholder": {
+    "message": "הערות פרטיות (נשמרות מקומית)…"
+  },
+  "onWishlist": {
+    "message": "ברשימת המשאלות שלך"
+  },
+  "owned": {
+    "message": "בבעלות"
+  },
+  "wishlist": {
+    "message": "במשאלות"
+  },
+  "ignored": {
+    "message": "התעלמת"
+  },
+  "earlyAccess": {
+    "message": "גישה מוקדמת"
+  },
+  "comingSoon": {
+    "message": "בקרוב"
+  },
+  "priceDrop": {
+    "message": "ירידת מחיר"
+  },
+  "valueMismatch": {
+    "message": "פער שווי"
+  },
+  "drm": {
+    "message": "DRM:"
+  },
+  "topTags": {
+    "message": "תגיות מובילות:"
+  },
+  "exportCsv": {
+    "message": "ייצא CSV"
+  },
+  "exportJson": {
+    "message": "ייצא JSON"
+  },
+  "copyAsText": {
+    "message": "העתק כטקסט"
+  },
+  "estimateValue": {
+    "message": "אמוד שווי"
+  },
+  "findDuplicates": {
+    "message": "מצא כפילויות"
+  },
+  "markDuplicates": {
+    "message": "סמן כפילויות"
+  },
+  "cardSetProgress": {
+    "message": "התקדמות סטי קלפים"
+  },
+  "filterByName": {
+    "message": "סינון לפי שם…"
+  },
+  "tradeSummary": {
+    "message": "סיכום עסקה (אומדן)"
+  },
+  "youOffer": {
+    "message": "אתם מציעים"
+  },
+  "theyOffer": {
+    "message": "הם מציעים"
+  },
+  "clearCache": {
+    "message": "נקה מטמון"
+  },
+  "viewOnMarket": {
+    "message": "צפה ב-Market"
+  },
+  "remainingCardDrops": {
+    "message": "drops קלפים שנותרו"
+  },
+  "openStore": {
+    "message": "פתח את חנות Steam"
+  },
+  "myWishlist": {
+    "message": "רשימת המשאלות שלי"
+  },
+  "myInventory": {
+    "message": "המלאי שלי"
+  },
+  "tShowLowest": {
+    "message": "הצג מחירים נמוכים"
+  },
+  "tHighlightOwned": {
+    "message": "הדגש משחקים בבעלות"
+  },
+  "tHighlightWish": {
+    "message": "הדגש משחקים במשאלות"
+  },
+  "tHideIgnored": {
+    "message": "הסתר 'התעלמתי' בחיפוש"
+  },
+  "tShowProton": {
+    "message": "הצג דירוג ProtonDB"
+  },
+  "tShowRegional": {
+    "message": "הצג מחירים אזוריים"
+  },
+  "tNotifyDeals": {
+    "message": "התרעות על מבצעים ברשימת משאלות"
+  },
+  "allSettings": {
+    "message": "כל ההגדרות…"
+  },
+  "checkingDeals": {
+    "message": "בודק מבצעים…"
+  },
+  "noDealData": {
+    "message": "אין נתוני מבצע"
+  },
+  "needsItadKeyMsg": {
+    "message": "הוסף מפתח API חינמי של IsThereAnyDeal כדי לראות מחירים."
+  },
+  "openOptionsLink": {
+    "message": "פתח הגדרות ←"
+  },
+  "setPricePerAlerts": {
+    "message": "הגדר התראות לפי מחיר"
+  },
+  "protonDbLabel": {
+    "message": "ProtonDB:"
+  },
+  "reportsWord": {
+    "message": "דיווחים"
+  },
+  "hltbLabel": {
+    "message": "HowLongToBeat:"
+  },
+  "searchWord": {
+    "message": "חיפוש"
+  },
+  "easiestWord": {
+    "message": "הקל ביותר"
+  },
+  "rarestWord": {
+    "message": "הנדיר ביותר"
+  },
+  "positiveWord": {
+    "message": "חיוביות"
+  },
+  "negativeWord": {
+    "message": "שליליות"
+  },
+  "cardsMarket": {
+    "message": "שוק קלפים"
+  },
+  "earlyAccessDesc": {
+    "message": "המשחק הזה בפיתוח פעיל."
+  },
+  "comingSoonDesc": {
+    "message": "עדיין לא יצא."
+  },
+  "thirdPartyDrm": {
+    "message": "DRM צד שלישי"
+  },
+  "reloadWithFilter": {
+    "message": "טען מחדש עם פילטר:"
+  },
+  "allLanguages": {
+    "message": "כל השפות"
+  },
+  "recentOnly": {
+    "message": "רק אחרונות"
+  },
+  "positiveOnly": {
+    "message": "רק חיוביות"
+  },
+  "negativeOnly": {
+    "message": "רק שליליות"
+  },
+  "minHrsPlaceholder": {
+    "message": "שעות מינ׳"
+  },
+  "minWordsPlaceholder": {
+    "message": "מילים מינ׳"
+  },
+  "anyRecommendation": {
+    "message": "כל המלצה"
+  },
+  "recommendedOnly": {
+    "message": "מומלץ בלבד"
+  },
+  "notRecommendedOnly": {
+    "message": "לא מומלץ בלבד"
+  },
+  "applyWord": {
+    "message": "החל"
+  },
+  "resetWord": {
+    "message": "איפוס"
+  },
+  "alreadyOwnedInPackage": {
+    "message": "כבר בבעלותך בחבילה:"
+  },
+  "lowWord": {
+    "message": "שפל"
+  },
+  "priceHistoryLabel": {
+    "message": "היסטוריית מחיר:"
+  },
+  "boosterPackCreator": {
+    "message": "יצירת booster pack"
+  },
+  "foilCards": {
+    "message": "קלפי Foil"
+  },
+  "bundleMath": {
+    "message": "חישוב Bundle:"
+  },
+  "itemsSeparately": {
+    "message": "פריטים בנפרד"
+  },
+  "vsBundle": {
+    "message": "מול Bundle"
+  },
+  "saveWord": {
+    "message": "חיסכון"
+  },
+  "inBundle": {
+    "message": "ב-Bundle"
+  },
+  "bundleNotCheaper": {
+    "message": "ה-Bundle לא זול יותר כאן"
+  },
+  "alertMeAt": {
+    "message": "התרע לי במחיר:"
+  },
+  "alertMeAtPlaceholder": {
+    "message": "התרע לי במחיר…"
+  },
+  "alertCheckedHourly": {
+    "message": "נבדק כל שעה — הפעל באפשרויות ← התראות"
+  },
+  "mostHelpfulReview": {
+    "message": "הביקורת המועילה ביותר"
+  },
+  "foundHelpfulWord": {
+    "message": "מצאו אותה מועילה"
+  },
+  "possibleReviewBomb": {
+    "message": "ייתכן וזו הצפת ביקורות שליליות"
+  },
+  "last3Days": {
+    "message": "3 הימים האחרונים"
+  },
+  "negativeVs": {
+    "message": "שליליות מול"
+  },
+  "baselineWord": {
+    "message": "קו בסיס"
+  },
+  "ownedByFriends": {
+    "message": "בבעלות חברים:"
+  },
+  "ofWord": {
+    "message": "מתוך"
+  },
+  "friendsCheckedSampled": {
+    "message": "חברים נבדקו (מדגם, פרופילים פרטיים לא נכללים)"
+  },
+  "sinceLastVisit": {
+    "message": "מאז הביקור האחרון שלך"
+  },
+  "bundleSavings": {
+    "message": "חיסכון ב-Bundle"
+  },
+  "hideForeverTitle": {
+    "message": "הסתר לצמיתות (רשימת חסימה של התוסף)"
+  },
+  "copiedToClipboard": {
+    "message": "רשימת המשאלות הועתקה ללוח."
+  },
+  "vsLow": {
+    "message": "מול השפל"
+  },
+  "atTarget": {
+    "message": "ביעד"
+  },
+  "marketQuickTools": {
+    "message": "כלים מהירים ל-Market"
+  },
+  "undercutBtn": {
+    "message": "תמחור מתחת"
+  },
+  "copyHashBtn": {
+    "message": "העתק hash name"
+  },
+  "openSteamDbBtn": {
+    "message": "פתח SteamDB"
+  },
+  "salesSummaryBtn": {
+    "message": "סיכום מכירות"
+  },
+  "buyOrderHelperBtn": {
+    "message": "עוזר הזמנת קנייה"
+  },
+  "currencyConverter": {
+    "message": "ממיר מטבעות"
+  },
+  "convertBtn": {
+    "message": "המר"
+  },
+  "priceHistoryChart": {
+    "message": "היסטוריית מחיר ב-Market"
+  },
+  "needsLoginForChart": {
+    "message": "התחבר ל-Steam כדי לראות את הגרף."
+  },
+  "valueHistoryBtn": {
+    "message": "היסטוריית שווי"
+  },
+  "sortByValueBtn": {
+    "message": "מיון לפי שווי ↓"
+  },
+  "groupByTypeBtn": {
+    "message": "קיבוץ לפי סוג"
+  },
+  "rarityBreakdownBtn": {
+    "message": "פירוט לפי נדירות/איכות"
+  },
+  "selectItemsBtn": {
+    "message": "בחירת פריטים"
+  },
+  "selectingBtn": {
+    "message": "בוחר… (לחץ לעצירה)"
+  },
+  "cs2StickerBtn": {
+    "message": "קישורי מדבקות CS2"
+  },
+  "exportJsonBtn": {
+    "message": "ייצא JSON"
+  },
+  "checkSteamRep": {
+    "message": "בדוק ב-SteamRep"
+  },
+  "holdToConfirmTitle": {
+    "message": "החזיקו 2 שניות ושחררו כדי לפתוח את הכפתור של Steam"
+  },
+  "holdToConfirmTrade": {
+    "message": "החזיקו לפתיחת הכפתור של Steam"
+  },
+  "useNormalButton": {
+    "message": "השתמש בכפתור הרגיל"
+  },
+  "countingItems": {
+    "message": "סופר פריטים…"
+  },
+  "itemsWord": {
+    "message": "פריטים"
+  },
+  "reviewCarefully": {
+    "message": "בדקו בעיון לפני אישור."
+  },
+  "libraryLastSeen": {
+    "message": "ספרייה (נראתה לאחרונה):"
+  },
+  "gamesWord": {
+    "message": "משחקים"
+  },
+  "hoursTotal": {
+    "message": "שעות בסך הכל"
+  },
+  "mediaLabel": {
+    "message": "מדיה:"
+  },
+  "badgesLabel": {
+    "message": "תגים:"
+  },
+  "badgesWord": {
+    "message": "תגים"
+  },
+  "libraryWord": {
+    "message": "ספרייה"
+  },
+  "sortPlaytimeDesc": {
+    "message": "מיון: זמן משחק ↓"
+  },
+  "neverPlayedFirst": {
+    "message": "לא שוחקו קודם"
+  },
+  "sortAZ": {
+    "message": "א ← ת"
+  },
+  "showUnplayedOnly": {
+    "message": "הצג רק לא-משוחקים"
+  },
+  "estimateLibraryValue": {
+    "message": "אמוד שווי ספרייה"
+  },
+  "badgeSummaryThisPage": {
+    "message": "סיכום badges (עמוד זה)"
+  },
+  "badgesShown": {
+    "message": "badges מוצגים"
+  },
+  "withProgress": {
+    "message": "עם התקדמות"
+  },
+  "totalWord": {
+    "message": "סה\"כ"
+  },
+  "closestToNextLevel": {
+    "message": "הקרובים ביותר לרמה הבאה:"
+  },
+  "fabTitle": {
+    "message": "הגדרות Steam Enhancer"
+  },
+  "welcomeTitle": {
+    "message": "ברוכים הבאים ל-Steam Enhancer"
+  },
+  "netWord": {
+    "message": "תקבל"
+  },
+  "invReadFailed": {
+    "message": "לא הצלחנו לקרוא את המלאי."
+  },
+  "invNoDuplicates": {
+    "message": "אין כפילויות."
+  },
+  "invMarkedDuplicates": {
+    "message": "סומנו {0} כפילויות בכתום."
+  },
+  "invNoCards": {
+    "message": "אין קלפי מסחר בתצוגת המלאי הנוכחית."
+  },
+  "invNoTiles": {
+    "message": "לא נמצאו פריטים במלאי."
+  },
+  "invPricingForSort": {
+    "message": "מתמחר פריטים למיון (60 הראשונים)…"
+  },
+  "invSorted": {
+    "message": "מוינו {0} הפריטים הראשונים לפי שווי הערימה כולה; ל-{1} יש מחיר. אלה שאין להם מחיר מופיעים אחריהם."
+  },
+  "invGrouped": {
+    "message": "קובצו {0} פריטים ל-{1} סוגים: {2}"
+  },
+  "invNoRarity": {
+    "message": "לא נמצאו תגיות נדירות/איכות בפריטי המלאי הזה."
+  },
+  "invSelectionOn": {
+    "message": "מצב בחירה פעיל — {0} נבחרו"
+  },
+  "invNoneSelected": {
+    "message": "לא נבחרו פריטים. לוחצים על \"בחירת פריטים\" ומסמנים פריטים."
+  },
+  "invNoneMarketableSelected": {
+    "message": "אף אחד מהפריטים שנבחרו אינו סחיר."
+  },
+  "invFewSnapshots": {
+    "message": "נשמרו עד כה {0} ערכים מלאים. ערך נשמר בכל פעם ש\"הערכת שווי\" מסיימת לתמחר את כל הפריטים."
+  },
+  "invSnapshotsRecorded": {
+    "message": "נרשמו {0} תמונות מצב מהלחיצות שלך על \"הערך שווי\" בעמוד הזה."
+  },
+  "invNoStickers": {
+    "message": "לא נראות מדבקות (פתח את מלאי ה-CS2 שלך)."
+  },
+  "invNoMarketable": {
+    "message": "אין פריטים סחירים בתצוגה הנוכחית."
+  },
+  "libTotalHours": {
+    "message": "סה\"כ: {0} שעות"
+  },
+  "libValueFailed": {
+    "message": "לא הצלחנו לתמחר אף משחק מהמדגם (כולם חינמיים או לא זמינים ב-{0}?)."
+  },
+  "mktNoListing": {
+    "message": "לא נמצאה הצעה."
+  },
+  "mktLowestListing": {
+    "message": "ההצעה הזולה ביותר: {0}"
+  },
+  "mktUndercutRow": {
+    "message": "-{0} ← הצע ב-{1} (תקבל ~{2})"
+  },
+  "mktCopied": {
+    "message": "הועתק: {0}"
+  },
+  "mktFetching": {
+    "message": "טוען…"
+  },
+  "mktFetchFailed": {
+    "message": "הטעינה נכשלה."
+  },
+  "mktLowestListed": {
+    "message": "המחיר הנמוך המוצע: {0}"
+  },
+  "mktMedian24": {
+    "message": "חציון (24 שעות): {0}"
+  },
+  "mktVolume24": {
+    "message": "נפח (24 שעות): {0}"
+  },
+  "mktFetchingOrderBook": {
+    "message": "טוען את ספר ההזמנות…"
+  },
+  "mktOrderBookFailed": {
+    "message": "טעינת ספר ההזמנות נכשלה."
+  },
+  "mktHighestBuy": {
+    "message": "הזמנת הקנייה הגבוהה: {0} ({1} הזמנות)"
+  },
+  "mktLowestSell": {
+    "message": "הצעת המכירה הזולה: {0} ({1} הצעות)"
+  },
+  "mktSuggestedBuy": {
+    "message": "מומלץ: הזמנת קנייה ב-{0}"
+  },
+  "mktSuggestedBuyWhy": {
+    "message": " כדי לעקוף את התור הנוכחי בהפרש המינימלי."
+  },
+  "mktSpread": {
+    "message": "מרווח: {0}"
+  },
+  "mktConverting": {
+    "message": "ממיר…"
+  },
+  "mktConvertFailed": {
+    "message": "ההמרה נכשלה (אין שער)."
+  },
+  "tradeNone": {
+    "message": "{0}: (אין)"
+  },
+  "tradeUnmarketable": {
+    "message": "(פריט לא סחיר)"
+  },
+  "discNoReplyBox": {
+    "message": "לא נמצאה תיבת תגובה בעמוד הזה."
+  },
+  "obStep1Title": {
+    "message": "היכנסו לעמוד של משחק"
+  },
+  "obStep1Desc": {
+    "message": "המחיר הנמוך, השפל ההיסטורי, דירוג ProtonDB, בעלות על DLC ועוד מופיעים אוטומטית בפאנל."
+  },
+  "obStep2Title": {
+    "message": "סימון משחקים בבעלותכם וברשימת המשאלות"
+  },
+  "obStep2Desc": {
+    "message": "רשימות החיפוש והחנות מסמנות משחקים שבבעלותכם, ברשימת המשאלות או שהתעלמתם מהם — עם אפשרות להסתיר כל אחד מהם."
+  },
+  "obStep3Title": {
+    "message": "כלים ל-Market ולמלאי"
+  },
+  "obStep3Desc": {
+    "message": "פתחו את ה-Market או את המלאי ב-Steam לתמחור נטו אחרי עמלה, הערכות שווי, מיון וקיבוץ פריטים ועוד."
+  },
+  "obStep4Title": {
+    "message": "הכול ניתן להפעלה ולכיבוי"
+  },
+  "obStep4Desc": {
+    "message": "לחצו על התג הצף \"SE\" (בפינה הימנית התחתונה של כל עמוד Steam) כדי לפתוח את כל ההגדרות."
+  },
+  "wlPanelTitle": {
+    "message": "Steam Enhancer — רשימת משאלות"
+  },
+  "wlLoading": {
+    "message": "טוען את רשימת המשאלות…"
+  },
+  "wlLoadingDetails": {
+    "message": "טוען פרטי חנות {0}/{1}…"
+  },
+  "wlLoadingPrices": {
+    "message": "מחפש את השפל ההיסטורי…"
+  },
+  "wlPrivateOrEmpty": {
+    "message": "רשימת המשאלות הזו פרטית או ריקה."
+  },
+  "wlNoOwner": {
+    "message": "לא הצלחנו לזהות של מי רשימת המשאלות הזו."
+  },
+  "wlSummary": {
+    "message": "{0} משחקים · {1} עכשיו · {2} במחיר מלא"
+  },
+  "wlOnSale": {
+    "message": "{0} במבצע"
+  },
+  "wlAtLow": {
+    "message": "{0} בשפל היסטורי"
+  },
+  "wlAtTarget": {
+    "message": "{0} הגיעו ליעד שלך"
+  },
+  "wlSearch": {
+    "message": "חיפוש…"
+  },
+  "wlReverse": {
+    "message": "הפוך סדר"
+  },
+  "wlSortPriority": {
+    "message": "הסדר שלך"
+  },
+  "wlSortPrice": {
+    "message": "מחיר"
+  },
+  "wlSortDiscount": {
+    "message": "הנחה"
+  },
+  "wlSortVsLow": {
+    "message": "הכי קרוב לשפל ההיסטורי"
+  },
+  "wlSortReviews": {
+    "message": "ביקורות"
+  },
+  "wlSortAdded": {
+    "message": "נוספו לאחרונה"
+  },
+  "wlSortReleased": {
+    "message": "תאריך יציאה"
+  },
+  "wlSortName": {
+    "message": "שם"
+  },
+  "wlOnSaleOnly": {
+    "message": "במבצע"
+  },
+  "wlAtLowOnly": {
+    "message": "בשפל היסטורי"
+  },
+  "wlAtTargetOnly": {
+    "message": "הגיעו ליעד"
+  },
+  "wlMaxPrice": {
+    "message": "מחיר מקסימלי"
+  },
+  "wlColGame": {
+    "message": "משחק"
+  },
+  "wlColPrice": {
+    "message": "מחיר"
+  },
+  "wlColDiscount": {
+    "message": "הנחה"
+  },
+  "wlColLow": {
+    "message": "שפל היסטורי"
+  },
+  "wlColVsLow": {
+    "message": "מול השפל"
+  },
+  "wlColReviews": {
+    "message": "ביקורות"
+  },
+  "wlColDeck": {
+    "message": "Steam Deck"
+  },
+  "wlColTarget": {
+    "message": "התראה ב-"
+  },
+  "wlColAdded": {
+    "message": "נוסף"
+  },
+  "wlNoMatches": {
+    "message": "אין משחקים שמתאימים לסינון."
+  },
+  "wlShowing": {
+    "message": "מוצגים {0} מתוך {1}"
+  },
+  "wlShowMore": {
+    "message": "הצג עוד {0}"
+  },
+  "wlFree": {
+    "message": "חינם"
+  },
+  "wlLowNow": {
+    "message": "בשפל עכשיו"
+  },
+  "deckVerified": {
+    "message": "מאומת"
+  },
+  "deckPlayable": {
+    "message": "ניתן לשחק"
+  },
+  "deckUnsupported": {
+    "message": "לא נתמך"
+  },
+  "range3M": {
+    "message": "3 ח׳"
+  },
+  "range1Y": {
+    "message": "שנה"
+  },
+  "rangeALL": {
+    "message": "הכול"
+  },
+  "chartFromVisits": {
+    "message": "מהביקורים שלך בעמוד הזה (הוסף מפתח IsThereAnyDeal באפשרויות להיסטוריה מלאה)."
+  },
+  "regionYou": {
+    "message": "אתה"
+  },
+  "regionNote": {
+    "message": "הומר ל-{0} לפי שער היום. Steam בדרך כלל לא מאפשר לקנות מחנות של אזור אחר."
+  },
+  "healthMissNote": {
+    "message": "Steam Enhancer לא מצא את המקום שלו בעמוד ({0}). ייתכן ש-Steam שינה אותו."
+  },
+  "healthReport": {
+    "message": "דווח על בעיה"
+  },
+  "healthDismiss": {
+    "message": "סגור"
+  },
+  "healthFeatureStorePanel": {
+    "message": "פאנל עמוד המשחק"
+  },
+  "healthFeatureWishlist": {
+    "message": "פאנל רשימת המשאלות"
+  },
+  "healthFeatureMarketItem": {
+    "message": "כלי עמוד פריט ב-Market"
+  },
+  "healthFeatureInventory": {
+    "message": "סרגל המלאי"
+  },
+  "optSecHelp": {
+    "message": "עזרה ודיווח"
+  },
+  "optHelpHint": {
+    "message": "אם משהו לא עובד, העתיקו את הדוח הזה והדביקו אותו ב-issue. הוא כולל רק את הגרסה, הדפדפן, אילו הגדרות שיניתם ואילו כלים לא מצאו את מקומם בעמוד. בלי כתובות, שמות, מפתחות או מזהי Steam. שום דבר לא נשלח לשום מקום."
+  },
+  "optReportCopy": {
+    "message": "העתק דוח"
+  },
+  "optReportCopied": {
+    "message": "הועתק"
+  },
+  "optReportIssue": {
+    "message": "פתח issue ב-GitHub"
+  },
+  "moreFromSolvaris": {
+    "message": "עוד מ־Solvaris"
+  },
+  "supportProject": {
+    "message": "תמכו בפרויקט"
+  },
+  "popupReport": {
+    "message": "דווח על בעיה"
+  },
+  "keepNLabel": {
+    "message": "השאר מכל פריט:"
+  },
+  "keepNTitle": {
+    "message": "כמה עותקים להשאיר מכל פריט בבחירת העודפים"
+  },
+  "itadUnavailable": {
+    "message": "IsThereAnyDeal לא עונה כרגע. נסו שוב מאוחר יותר."
+  },
+  "protonUnavailable": {
+    "message": "לא עונה כרגע"
+  },
+  "fxUnavailable": {
+    "message": "שערי החליפין לא זמינים כרגע, ולכן אי אפשר להשוות מחירים אזוריים."
+  },
+  "itemNotePlaceholder": {
+    "message": "הערה פרטית על הפריט (נשמרת בדפדפן הזה)…"
+  },
+  "notifNearLow": {
+    "message": "קרוב לשפל ההיסטורי"
+  },
+  "notifNearLowMsg": {
+    "message": "{0} (השפל אי פעם {1})"
+  },
+  "optNearLow": {
+    "message": "התראה גם כשמשחק ברשימת המשאלות קרוב לשפל ההיסטורי שלו בעד אחוזים אלה (0 = כבוי)"
+  },
+  "optNearLowHint": {
+    "message": "משתמש בשפל ההיסטורי של Steam מ-IsThereAnyDeal. משחק שכבר הוכרז כמבצע לא מוכרז פעמיים."
+  },
+  "optRegions": {
+    "message": "אזורים להשוואת מחירים (לא חובה)"
+  },
+  "optRegionsHint": {
+    "message": "קודי מדינה בני שתי אותיות מופרדים בפסיקים, למשל us, de, pl, tr, br (עד 15). אם ריק, נעשה שימוש בשתים-עשרה המובנות."
+  },
+  "muteAlerts": {
+    "message": "השתק התראות למשחק הזה"
+  },
+  "unmuteAlerts": {
+    "message": "ההתראות מושתקות. לחצו להפעלה מחדש"
+  },
+  "priceStatsDropped": {
+    "message": "המחיר ירד ב-{0} (לפני {1} ימים)."
+  },
+  "priceStatsHeld": {
+    "message": "אותו מחיר כבר {0} ימים. הירידה האחרונה: {1} (לפני {2} ימים)."
+  },
+  "priceStatsNoDrop": {
+    "message": "אותו מחיר כבר {0} ימים. אין ירידה בהיסטוריה שיש לנו."
+  },
+  "achAllList": {
+    "message": "כל ההישגים ({0})"
+  },
+  "achHidden": {
+    "message": "מוסתר"
+  },
+  "achShowingFirst": {
+    "message": "מוצגים {0} הראשונים מתוך {1}."
+  },
+  "friendsChecking": {
+    "message": "בודק חברים… {0}/{1}"
+  },
+  "optFriendsToCheck": {
+    "message": "כמה חברים \"בבעלות חברים\" בודק (5–100)"
+  },
+  "optFriendsToCheckHint": {
+    "message": "יותר חברים אומר יותר בקשות בפעם הראשונה. כל חבר נשמר ל-6 שעות."
+  },
+  "opt_showFab": {
+    "message": "הצג את תג \"SE\" הצף בעמודי Steam"
+  },
+  "opt_showFloatingTools": {
+    "message": "הצג את פאנלי הכלים הצפים בעמודים ש-Steam בנה מחדש (סרגל ספרייה, כלי Market Beta)"
+  },
+  "ctxSearchItad": {
+    "message": "חפש את המחיר הנמוך ב-IsThereAnyDeal"
+  },
+  "ctxSearchSteamDb": {
+    "message": "חפש ב-SteamDB"
+  },
+  "ctxSearchProtonDb": {
+    "message": "בדוק דירוג ב-ProtonDB"
+  },
+  "myListingsTitle": {
+    "message": "ההצעות שלי:"
+  },
+  "checkListingsBtn": {
+    "message": "בדוק מחירים"
+  },
+  "myListingsSummary": {
+    "message": "{0} הצעות בעמוד הזה · תקבלו {1}"
+  },
+  "checkingListings": {
+    "message": "בודק {0}/{1}…"
+  },
+  "listingsChecked": {
+    "message": "נבדקו {0} מתוך {2} הצעות · {1} נעקפו במחיר"
+  },
+  "listingLowest": {
+    "message": "הזול ביותר"
+  },
+  "listingUndercut": {
+    "message": "נעקף ב-{0}"
+  },
+  "recentAlerts": {
+    "message": "התראות אחרונות"
+  },
+  "cacheCleared": {
+    "message": "נוקה!"
+  },
+  "notifWishlistDeal": {
+    "message": "מבצע ברשימת המשאלות: ⁦-{0}%⁩"
+  },
+  "notifFreePromo": {
+    "message": "בחינם לזמן מוגבל!"
+  },
+  "notifPriceAlert": {
+    "message": "הגיע ליעד המחיר"
+  },
+  "notifPriceAlertMsg": {
+    "message": "{0} ב-{1} (היעד שלך: {2})"
+  },
+  "optSearch": {
+    "message": "חיפוש בהגדרות…"
+  },
+  "optFooterUnofficial": {
+    "message": "Steam Enhancer הוא כלי לא רשמי. אין לו קשר ל-Valve או ל-Steam."
+  },
+  "optSourceLink": {
+    "message": "קוד המקור ב-GitHub"
+  },
+  "optSecPrices": {
+    "message": "מחירים ומפתחות"
+  },
+  "optSecStore": {
+    "message": "עמודי חנות"
+  },
+  "optSecLists": {
+    "message": "חיפוש, רשימות ורשימת משאלות"
+  },
+  "optSecMarket": {
+    "message": "Market, מלאי וטריידים"
+  },
+  "optSecCommunity": {
+    "message": "פרופילים וספרייה"
+  },
+  "optSecNotify": {
+    "message": "התראות"
+  },
+  "optSecAdvanced": {
+    "message": "מתקדם"
+  },
+  "optSecPresets": {
+    "message": "פרופילים מוכנים"
+  },
+  "optSecBackup": {
+    "message": "גיבוי ואיפוס"
+  },
+  "optItadKey": {
+    "message": "מפתח API של IsThereAnyDeal (נדרש למחירים)"
+  },
+  "optItadKeyHint": {
+    "message": "כל בדיקת מחיר (המחיר הנמוך, השפל ההיסטורי, היסטוריית המחירים, תגיות ברשימות ובחיפוש, התראות על מבצעים) דורשת מפתח חינמי מאז ש-IsThereAnyDeal שינו את ה-API שלהם. רשמו אפליקציה חינמית ב-[isthereanydeal.com/apps/my/](https://isthereanydeal.com/apps/my/) והדביקו כאן את המפתח. הוא נשאר בדפדפן שלכם ונשלח רק ל-api.isthereanydeal.com."
+  },
+  "optItadKeyPlaceholder": {
+    "message": "הדביקו את מפתח ה-ITAD החינמי"
+  },
+  "optCountry": {
+    "message": "מדינה למחירים"
+  },
+  "optCountryHint": {
+    "message": "שתי אותיות, למשל IL או DE. השאירו ריק כדי להשתמש במדינה ש-Steam מציג לכם."
+  },
+  "optAuto": {
+    "message": "אוטומטי"
+  },
+  "optDisplayCurrency": {
+    "message": "מטבע תצוגה (לא חובה)"
+  },
+  "optDisplayCurrencyHint": {
+    "message": "שלוש אותיות, למשל ILS או EUR. המחירים יוצגו גם במטבע הזה, ומחירים אזוריים יושוו בו."
+  },
+  "optSteamKey": {
+    "message": "מפתח Steam Web API שלך (לא חובה)"
+  },
+  "optSteamKeyHint": {
+    "message": "בשביל כמה חברים מחזיקים במשחק, ההתקדמות שלכם בהישגים, וכל הספרייה שלכם עם שעות המשחק. קבלו מפתח חינמי משלכם ב-[steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey). הוא נשאר בדפדפן ונשלח רק ל-api.steampowered.com."
+  },
+  "optDealThreshold": {
+    "message": "הנחה מינימלית להתראות על מבצעים (%)"
+  },
+  "optQuietFrom": {
+    "message": "שעות שקטות מ-"
+  },
+  "optQuietTo": {
+    "message": "שעות שקטות עד"
+  },
+  "optQuietHint": {
+    "message": "בשעות האלה ההתראות רק נאספות בחלון של הכפתור בסרגל, בלי התראת מערכת. השאירו ריק כדי לבטל."
+  },
+  "optCustomCss": {
+    "message": "CSS מותאם לעמודי Steam"
+  },
+  "optCustomCssHint": {
+    "message": "מתווסף לכל עמוד בחנות ובקהילה של Steam. נשמר רק בדפדפן הזה (לא מסונכרן)."
+  },
+  "optPresetsHint": {
+    "message": "פרופיל מוכן מדליק ומכבה את כל האפשרויות בבת אחת. מפתחות, מדינה וערכים אחרים לא משתנים."
+  },
+  "presetMinimal": {
+    "message": "מינימלי"
+  },
+  "presetDeals": {
+    "message": "צייד מבצעים"
+  },
+  "presetTrader": {
+    "message": "סוחר"
+  },
+  "presetEverything": {
+    "message": "הכול"
+  },
+  "optPresetConfirm": {
+    "message": "לעבור לפרופיל \"{0}\"? זה משנה אילו פיצ'רים פעילים."
+  },
+  "optBackupHint": {
+    "message": "קובץ הגיבוי כולל את ההגדרות, ההערות, מחירי ההתראות, המשחקים המוסתרים וההיסטוריות שהתוסף שומר. מפתחות API לא נכללים אלא אם מסמנים את התיבה. ייבוא שלו בדפדפן אחר משחזר הכול."
+  },
+  "optExport": {
+    "message": "ייצוא גיבוי"
+  },
+  "optImport": {
+    "message": "ייבוא גיבוי"
+  },
+  "optClearCache": {
+    "message": "ניקוי מטמון"
+  },
+  "optClearBlocklist": {
+    "message": "הצג שוב משחקים מוסתרים"
+  },
+  "optReset": {
+    "message": "איפוס הגדרות"
+  },
+  "optShow": {
+    "message": "הצג"
+  },
+  "optHide": {
+    "message": "הסתר"
+  },
+  "optSaved": {
+    "message": "נשמר"
+  },
+  "optSaveFailed": {
+    "message": "השמירה נכשלה: {0}"
+  },
+  "optResetConfirm": {
+    "message": "לאפס את כל ההגדרות לברירת המחדל? מפתחות ה-API נשמרים."
+  },
+  "optResetDone": {
+    "message": "ההגדרות אופסו"
+  },
+  "optCacheCleared": {
+    "message": "המטמון נוקה"
+  },
+  "optClearBlocklistConfirm": {
+    "message": "להציג שוב את כל המשחקים שהסתרתם עם ✕ בחיפוש?"
+  },
+  "optBlocklistCleared": {
+    "message": "המשחקים המוסתרים מוצגים שוב"
+  },
+  "optExported": {
+    "message": "הגיבוי הורד"
+  },
+  "optNotABackup": {
+    "message": "זה לא קובץ גיבוי של Steam Enhancer."
+  },
+  "optImportConfirm": {
+    "message": "לייבא את הגיבוי? הוא מחליף את ההגדרות והנתונים השמורים הנוכחיים."
+  },
+  "optImported": {
+    "message": "יובא. טענו מחדש את לשוניות Steam כדי להחיל."
+  },
+  "optImportFailed": {
+    "message": "הייבוא נכשל: {0}"
+  },
+  "opt_showLowestPrice": {
+    "message": "המחיר הנמוך הנוכחי בכל החנויות"
+  },
+  "opt_showPriceHistory": {
+    "message": "שפל היסטורי וגרף היסטוריית מחירים"
+  },
+  "opt_showRegionalPricing": {
+    "message": "מחירים אזוריים, מומרים (איטי יותר)"
+  },
+  "opt_showStorePriceAlerts": {
+    "message": "שדה \"התרע לי ב-\" בעמודי חנות"
+  },
+  "opt_showBundleSavings": {
+    "message": "חבילה מול קנייה בנפרד"
+  },
+  "opt_showSteamDBLink": {
+    "message": "קישורים ל-SteamDB, Barter.vg, SteamCharts"
+  },
+  "opt_showProtonDB": {
+    "message": "דירוג ProtonDB (לינוקס / Steam Deck)"
+  },
+  "opt_showHowLongToBeat": {
+    "message": "קישור ל-HowLongToBeat"
+  },
+  "opt_showPlayersOnline": {
+    "message": "שחקנים מחוברים עכשיו"
+  },
+  "opt_showAchievementStats": {
+    "message": "סטטיסטיקות הישגים"
+  },
+  "opt_showDlcCheck": {
+    "message": "סימון DLC שבבעלותך"
+  },
+  "opt_showCardSetValue": {
+    "message": "קישורים לקלפי מסחר"
+  },
+  "opt_showReviewBreakdown": {
+    "message": "פירוט ביקורות (חיוביות / שליליות)"
+  },
+  "opt_showLiveReviewFilters": {
+    "message": "סינון ביקורות (שעות משחק, אורך) על מדגם של ביקורות"
+  },
+  "opt_showBestReview": {
+    "message": "קטע מהביקורת המועילה ביותר"
+  },
+  "opt_showReviewBombDetector": {
+    "message": "סימון חשד להפצצת ביקורות"
+  },
+  "opt_highlightOwned": {
+    "message": "הדגשת משחקים שבבעלותך"
+  },
+  "opt_highlightWishlist": {
+    "message": "הדגשת משחקים ברשימת המשאלות"
+  },
+  "opt_highlightIgnored": {
+    "message": "הדגשת משחקים שהתעלמת מהם"
+  },
+  "opt_hideOwnedInSearch": {
+    "message": "הסתרת משחקים שבבעלותך בחיפוש"
+  },
+  "opt_hideIgnoredInSearch": {
+    "message": "הסתרת משחקים שהתעלמת מהם בחיפוש"
+  },
+  "opt_enableWishlistExport": {
+    "message": "פאנל רשימת המשאלות (טבלה, סינון, ייצוא)"
+  },
+  "opt_enableMarketTools": {
+    "message": "כלי Market (מחיר נטו, עקיפה, ההצעות שלי)"
+  },
+  "opt_showBuyOrderHelper": {
+    "message": "עזרה בהזמנות קנייה"
+  },
+  "opt_enableInventoryTools": {
+    "message": "כלי מלאי"
+  },
+  "opt_enableQuickSell": {
+    "message": "שולחן מכירה: מחשבון מחיר ועמלות"
+  },
+  "opt_showTileSortGroup": {
+    "message": "מיון וקיבוץ פריטים במלאי"
+  },
+  "opt_enableTradeOfferTools": {
+    "message": "סיכום שווי בהצעות טרייד"
+  },
+  "opt_showTradeHistory": {
+    "message": "זכירת הצעות שנצפו לפי שותף (בדפדפן הזה)"
+  },
+  "opt_showLibraryValue": {
+    "message": "הערכת שווי הספרייה (עמוד /games)"
+  },
+  "opt_showBadgeTracker": {
+    "message": "סיכום התקדמות תגים (עמוד /badges)"
+  },
+  "opt_showMediaShortcuts": {
+    "message": "קיצורי דרך לצילומי מסך ויצירות בפרופילים"
+  },
+  "opt_showFriendsOwnership": {
+    "message": "כמה חברים מחזיקים במשחק (דורש מפתח Steam שלך)"
+  },
+  "opt_notifyWishlistDeals": {
+    "message": "התראה על מבצעים ברשימת המשאלות (כל שעה)"
+  },
+  "opt_notifyStorePriceAlerts": {
+    "message": "התראה כשמחיר מגיע ליעד"
+  },
+  "opt_notifyFreePromos": {
+    "message": "התראה כשמשחק בחינם לזמן מוגבל"
+  },
+  "myAchievements": {
+    "message": "ההישגים שלך:"
+  },
+  "perfectGame": {
+    "message": "100%"
+  },
+  "opt_showDeckBadge": {
+    "message": "תאימות ל-Steam Deck"
+  },
+  "stopWord": {
+    "message": "עצירה"
+  },
+  "continueWord": {
+    "message": "המשך"
+  },
+  "pricePageBtn": {
+    "message": "תמחור העמוד הזה"
+  },
+  "pricingPage": {
+    "message": "נשאלו {0} מתוך {1} מחירים בעמוד הזה."
+  },
+  "selectSparesBtn": {
+    "message": "בחירת עודפים"
+  },
+  "steamBusy": {
+    "message": "Steam ביקש להאט. אפשר לנסות שוב אחרי {0}."
+  },
+  "invValueKnown": {
+    "message": "שווי ידוע {0} · תומחרו {1} מתוך {2} פריטים"
+  },
+  "removeOneBtn": {
+    "message": "הסרה"
+  },
+  "confirmRemoveOne": {
+    "message": "להסיר את \"{0}\" ({1}) מהשוק?"
+  },
+  "removedOne": {
+    "message": "Steam קיבל את ההסרה של \"{0}\". רעננו את העמוד כדי לראות את הרשימה העדכנית."
+  },
+  "removeUnclear": {
+    "message": "לא התקבלה תשובה ברורה מ-Steam על \"{0}\". רעננו את העמוד כדי לבדוק אם הוא עדיין מוצע."
+  },
+  "mktNoFees": {
+    "message": "העמוד הזה לא מציג את עמלות הארנק, ולכן לא מחושב סכום נטו."
+  },
+  "deskTitle": {
+    "message": "שולחן מכירה"
+  },
+  "deskOpenBtn": {
+    "message": "פתיחת שולחן המכירה"
+  },
+  "deskOneBtn": {
+    "message": "כמה אקבל?"
+  },
+  "deskClose": {
+    "message": "סגירה"
+  },
+  "deskIntro": {
+    "message": "כאן רק מחשבים. שום דבר לא מוצע למכירה מכאן: מעתיקים את המחיר ומוכרים בחלון של Steam."
+  },
+  "deskNoWallet": {
+    "message": "העמוד הזה לא מציג את המטבע והעמלות של הארנק, ולכן לא מחושב דבר. רעננו את עמוד המלאי כשאתם מחוברים."
+  },
+  "deskNotYours": {
+    "message": "שולחן המכירה עובד רק במלאי שלך."
+  },
+  "deskSkipped": {
+    "message": "{0} פריטים שנבחרו לא נכללו: אי אפשר למכור אותם בשוק, או שאינם עוד במלאי הזה."
+  },
+  "deskSelectionChanged": {
+    "message": "הפריט הפתוח השתנה. בחרו את הפריט ונסו שוב."
+  },
+  "deskUnknown": {
+    "message": "לא ידוע"
+  },
+  "deskCopy": {
+    "message": "העתקת מחיר"
+  },
+  "deskCopied": {
+    "message": "הועתק {0}"
+  },
+  "deskCopyFailed": {
+    "message": "הדפדפן לא אפשר להעתיק."
+  },
+  "deskRefresh": {
+    "message": "רענון מחיר"
+  },
+  "deskCopyId": {
+    "message": "עותק מס' {0}"
+  },
+  "deskHave": {
+    "message": "{0} בערימה הזו"
+  },
+  "deskQuantity": {
+    "message": "כמות"
+  },
+  "deskStart": {
+    "message": "נקודת מוצא"
+  },
+  "deskMatch": {
+    "message": "ההצעה הזולה ביותר"
+  },
+  "deskUnder": {
+    "message": "צעד אחד מתחת לזולה ביותר"
+  },
+  "deskTopBuyer": {
+    "message": "הזמנת הקנייה הגבוהה"
+  },
+  "deskManual": {
+    "message": "מחיר משלי"
+  },
+  "deskBuyerPrice": {
+    "message": "הקונה משלם"
+  },
+  "deskFee": {
+    "message": "עמלות"
+  },
+  "deskBuyerPays": {
+    "message": "הקונה משלם"
+  },
+  "deskYouGet": {
+    "message": "תקבלו"
+  },
+  "deskLowest": {
+    "message": "הזול ביותר"
+  },
+  "deskHighestBuy": {
+    "message": "קנייה גבוהה"
+  },
+  "deskUsual": {
+    "message": "רגיל (חציון)"
+  },
+  "deskAsking": {
+    "message": "שואל את Steam…"
+  },
+  "deskFailed": {
+    "message": "Steam לא החזיר מחיר. לא מניחים דבר; אפשר לנסות שוב או להקליד מחיר."
+  },
+  "deskNoPrice": {
+    "message": "אין מחיר, ולכן לא מחושב דבר. אפשר להקליד מחיר, למשל 1.25."
+  },
+  "deskBadQuantity": {
+    "message": "הכמות חייבת להיות מספר שלם מ-1 עד {0}."
+  },
+  "deskTooLow": {
+    "message": "המחיר נמוך מכדי לכסות את העמלות של Steam."
+  },
+  "deskRounded": {
+    "message": "אי אפשר לגבות ב-Steam בדיוק {0}; המחיר הקרוב מתחתיו הוא {1}."
+  },
+  "deskBelowUsual": {
+    "message": "{0}% מתחת למחיר הרגיל"
+  },
+  "deskNoUsual": {
+    "message": "אין מחיר רגיל להשוואה"
+  },
+  "deskTotal": {
+    "message": "תקבלו {0} על כל {2} השורות"
+  },
+  "deskTotalPartial": {
+    "message": "חלקי: {0} על {1} מתוך {2} שורות. לשאר אין סכום."
+  },
+  "deskTotalNone": {
+    "message": "אין עדיין סכום כולל."
+  },
+  "deskOld": {
+    "message": "המחיר ישן מדקה"
+  },
+  "deskFresh": {
+    "message": "המחיר נבדק עכשיו"
+  },
+  "tradeChanged": {
+    "message": "ההצעה השתנתה מאז שהסתכלתם"
+  },
+  "tradeSeen": {
+    "message": "ראיתי"
+  },
+  "tradeAdded": {
+    "message": "נוסף: {0}"
+  },
+  "tradeRemoved": {
+    "message": "הוסר: {0}"
+  },
+  "tradeSwapped": {
+    "message": "הוחלף בעותק אחר באותו שם: {0}"
+  },
+  "tradeAmount": {
+    "message": "הכמות השתנתה: {0}, מ-{1} ל-{2}"
+  },
+  "tradeKnownValue": {
+    "message": "שווי ידוע"
+  },
+  "tradeNoPrice": {
+    "message": "{0} בלי מחיר"
+  },
+  "tradeUntradable": {
+    "message": "{0} מסומנים כלא סחירים"
+  },
+  "tradePartial": {
+    "message": "לחלק מהפריטים אין מחיר, ולכן אי אפשר להשוות בין הצדדים."
+  },
+  "tradePriorCount": {
+    "message": "צפיתם ב-{0} הצעות קודמות עם השותף הזה בדפדפן הזה."
+  },
+  "tradeFlagGiveOnly": {
+    "message": "אתם נותנים פריטים ולא מקבלים דבר."
+  },
+  "tradeFlagSameName": {
+    "message": "בשני הצדדים יש פריט באותו שם. אלה עותקים שונים; כדאי להשוות."
+  },
+  "tradeFlagOneForMany": {
+    "message": "אתם נותנים פריט יקר תמורת הרבה פריטים זולים."
+  },
+  "holdKeep": {
+    "message": "להמשיך להחזיק…"
+  },
+  "obStartNow": {
+    "message": "להתחיל עכשיו"
+  },
+  "obAddKey": {
+    "message": "הוספת מפתח מחירים חינמי"
+  },
+  "lowestSeen": {
+    "message": "הנמוך ביותר שראיתם כאן מאז {0}: {1}"
+  },
+  "targetPaused": {
+    "message": "מושהה: היעד הזה ב-{0}, והחנות מציגה עכשיו מטבע אחר. הזינו אותו שוב כדי להשתמש בו."
+  },
+  "libValueKnown": {
+    "message": "שווי ידוע {0} במחירים הנוכחיים · תומחרו {1} מתוך {2} משחקים"
+  },
+  "optIncludeKeys": {
+    "message": "לכלול את מפתחות ה-API שלי בקובץ (כל מי שיש לו את הקובץ יכול לקרוא אותם)"
+  },
+  "optExportedKeys": {
+    "message": "יוצא עם מפתחות ה-API. שמרו על הקובץ פרטי."
+  },
+  "optCheckKey": {
+    "message": "בדיקת המפתח"
+  },
+  "optKeyChecking": {
+    "message": "בודק…"
+  },
+  "optKeyWorks": {
+    "message": "המפתח עובד."
+  },
+  "optKeyRejected": {
+    "message": "IsThereAnyDeal דחה את המפתח הזה."
+  },
+  "optKeyNoAnswer": {
+    "message": "לא התקבלה תשובה ברורה מ-IsThereAnyDeal. נסו שוב מאוחר יותר."
+  },
+  "optKeyMissing": {
+    "message": "הדביקו קודם מפתח."
+  },
+  "popupNoAccess": {
+    "message": "הדפדפן לא מאפשר לתוסף הזה לפעול בעמודי Steam."
+  },
+  "popupGrant": {
+    "message": "אישור גישה ל-Steam"
+  },
+  "holdRelease": {
+    "message": "עכשיו לשחרר"
+  },
+  "tradeGiveMore": {
+    "message": "אתם נותנים {0} יותר ממה שאתם מקבלים"
+  },
+  "tradeGetMore": {
+    "message": "אתם מקבלים {0} יותר ממה שאתם נותנים"
+  },
+  "tradeEven": {
+    "message": "לשני הצדדים אותו שווי ידוע"
+  },
+  "deskHaveUnknown": {
+    "message": "גודל הערימה לא ידוע"
+  },
+  "invPartLoaded": {
+    "message": "(Steam טען רק {0} מתוך {1} פריטים)"
+  },
+  "removeNoPrice": {
+    "message": "אי אפשר לקרוא את השם או המחיר של ההצעה הזו, ולכן היא לא מוסרת מכאן. השתמשו בכפתור של Steam."
+  },
+  "libPlayed": {
+    "message": "{0} שעות משחק · {1} לא שוחקו מעולם"
+  },
+  "itadCredit": {
+    "message": "היסטוריית מחירים ומחירי שפל: IsThereAnyDeal"
+  },
+  "wlSortLabel": {
+    "message": "מיון לפי"
+  },
+  "chartSpoken": {
+    "message": "גרף מחיר מ־{0} עד {1}. הנמוך ביותר {2} ב־{3}, האחרון {4}."
+  }
+}

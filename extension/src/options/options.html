@@ -1,0 +1,45 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Steam Enhancer — Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <header class="top">
+    <img src="../../icons/icon128.png" alt="" width="40" height="40" />
+    <div class="title">
+      <h1>Steam Enhancer</h1>
+      <p id="version"></p>
+    </div>
+    <input type="search" id="search" data-i18n-placeholder="optSearch" placeholder="Search settings…" />
+    <span id="status" class="status" role="status" aria-live="polite"></span>
+  </header>
+
+  <div class="layout">
+    <nav id="nav" aria-label="Sections"></nav>
+    <main id="sections"></main>
+  </div>
+
+  <footer>
+    <h2 data-i18n="supportProject">Support this project</h2>
+    <p class="support">
+      <a href="https://ko-fi.com/solvaris1" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+      <a href="https://buymeacoffee.com/solvaris" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+      <a href="https://www.patreon.com/c/Solvaris" target="_blank" rel="noopener noreferrer">Patreon</a>
+    </p>
+    <p data-i18n="optFooterUnofficial">Steam Enhancer is an unofficial enhancement tool. Not affiliated with Valve or Steam.</p>
+    <p><a href="https://github.com/DrummingBird1/steam-enhancer" target="_blank" rel="noopener" data-i18n="optSourceLink">Source on GitHub</a></p>
+    <p><a href="../whatsnew/whatsnew.html" target="_blank" rel="noopener" data-i18n="whatsNewLink">What's new</a></p>
+    <p><a id="site-link" href="https://solvaris-website.pages.dev/projects/steam-enhancer/" target="_blank" rel="noopener noreferrer" data-i18n="moreFromSolvaris">More from Solvaris</a></p>
+  </footer>
+
+  <input id="import-file" type="file" accept="application/json" hidden />
+  <script src="../lib/storage.js"></script>
+  <script src="../lib/targets.js"></script>
+  <script src="../lib/migrate.js"></script>
+  <script src="../lib/health.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

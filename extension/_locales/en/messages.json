@@ -1,0 +1,1814 @@
+{
+  "reviewSampleLabel": {
+    "message": "Filter a sample of reviews:"
+  },
+  "reviewSampleCount": {
+    "message": "{0} of {1} reviews in the sample match (the most helpful, all languages; yours first)."
+  },
+  "reviewRecLabel": {
+    "message": "Recommendation"
+  },
+  "reviewSampleNone": {
+    "message": "No review in the sample matches."
+  },
+  "reviewSampleUnavailable": {
+    "message": "Steam did not return reviews for this game."
+  },
+  "reviewReadFull": {
+    "message": "Read the full review"
+  },
+  "reviewUp": {
+    "message": "Recommended"
+  },
+  "reviewDown": {
+    "message": "Not recommended"
+  },
+  "reviewMeta": {
+    "message": "{0} h · {1} words · {2} found it helpful"
+  },
+  "perHour": {
+    "message": "Price per hour"
+  },
+  "perHourOwn": {
+    "message": "from your own {0} h"
+  },
+  "perHourReviews": {
+    "message": "from the median {0} h of {1} reviewers"
+  },
+  "perHourReviewsShort": {
+    "message": "from reviewers' median {0} h"
+  },
+  "opt_showPricePerHour": {
+    "message": "Price per hour on store pages (your hours, else reviewers' median)"
+  },
+  "opt_showReviewCompare": {
+    "message": "Recent and all-time reviews side by side"
+  },
+  "reviewsCompare": {
+    "message": "Reviews: recent vs. all time"
+  },
+  "reviewsRecent": {
+    "message": "Recent"
+  },
+  "reviewsAllTime": {
+    "message": "All time"
+  },
+  "reviewsRecentBetter": {
+    "message": "Recent reviews {0} points better"
+  },
+  "reviewsRecentWorse": {
+    "message": "Recent reviews {0} points worse"
+  },
+  "wlSortLow": {
+    "message": "Lowest price seen"
+  },
+  "wlSortPerHour": {
+    "message": "Price per hour"
+  },
+  "wlColPerHour": {
+    "message": "Per hour"
+  },
+  "wlPerHourUnknown": {
+    "message": "Open the game's store page once to learn its hours"
+  },
+  "notifWishlistDigest": {
+    "message": "{0} wishlist deals"
+  },
+  "notifAndMore": {
+    "message": "and {0} more on your wishlist"
+  },
+  "libFinishedN": {
+    "message": "Finished: {0}"
+  },
+  "libSkipN": {
+    "message": "Set aside: {0}"
+  },
+  "libSortLabel": {
+    "message": "Sort the list"
+  },
+  "libSortName": {
+    "message": "By name"
+  },
+  "libSortHours": {
+    "message": "By hours played"
+  },
+  "libSortLast": {
+    "message": "By last played"
+  },
+  "libMarkFor": {
+    "message": "Mark {0}"
+  },
+  "libMarkNone": {
+    "message": "No mark"
+  },
+  "libMarkFinished": {
+    "message": "Finished"
+  },
+  "libMarkSkip": {
+    "message": "Set aside"
+  },
+  "libBucketEmpty": {
+    "message": "Nothing here."
+  },
+  "optSecShortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "optShortcutNone": {
+    "message": "not set"
+  },
+  "optShortcutChange": {
+    "message": "Change shortcuts"
+  },
+  "cmdTogglePanel": {
+    "message": "Show or hide the Steam Enhancer panel on this Steam tab"
+  },
+  "cmdOpenWishlist": {
+    "message": "Open your Steam wishlist"
+  },
+  "cmdOpenItad": {
+    "message": "Look up this game on IsThereAnyDeal"
+  },
+  "tradeHoldDays": {
+    "message": "{0} days"
+  },
+  "tradeHoldOneDay": {
+    "message": "1 day"
+  },
+  "tradeHoldNone": {
+    "message": "none"
+  },
+  "whatsNewLink": {
+    "message": "What's new"
+  },
+  "wnTitle": {
+    "message": "What's new in Steam Enhancer {0}"
+  },
+  "wnWelcomeTitle": {
+    "message": "Welcome to Steam Enhancer"
+  },
+  "wnUpdatedFrom": {
+    "message": "updated from {0}"
+  },
+  "wnWelcomeBody": {
+    "message": "Open any Steam page: the tools appear by themselves. Prices from other stores need a free key, which you can add in the settings at any time."
+  },
+  "wnOpenSettings": {
+    "message": "Open settings"
+  },
+  "wnNewHeading": {
+    "message": "New"
+  },
+  "wnChangedHeading": {
+    "message": "Changed"
+  },
+  "wnFixedHeading": {
+    "message": "Fixed"
+  },
+  "wnFullHistory": {
+    "message": "Full version history"
+  },
+  "wnNewDesk": {
+    "message": "Sell desk in the inventory: what the buyer pays, the fee and what you receive, starting at quantity 1. It only calculates; you sell in Steam's own window."
+  },
+  "wnNewTrade": {
+    "message": "Trade offers show what changed since you looked, also an item swapped for another copy with the same name, and a change locks the accept button again."
+  },
+  "wnNewWishlist": {
+    "message": "Wishlist: what got cheaper since your last visit, and a minimum discount filter."
+  },
+  "wnNewLedger": {
+    "message": "Market ledger: the rows of your own market history that you open are summed per item and per month, with fees and a CSV export. Kept only in this browser."
+  },
+  "wnNewLibrary": {
+    "message": "Library insights with your own Steam key: backlog, most played, what to play next and a CSV export."
+  },
+  "wnNewHold": {
+    "message": "Trade offers show how many days Steam would hold the items."
+  },
+  "wnNewCompact": {
+    "message": "Compact mode for smaller panels and toolbars (Settings, Advanced)."
+  },
+  "wnNewBrowsers": {
+    "message": "Packages for Firefox and Edge next to Chrome."
+  },
+  "wnChangedKeys": {
+    "message": "API keys stay in this browser and are left out of backups unless you tick the box for it."
+  },
+  "wnChangedTargets": {
+    "message": "Price targets remember their currency, and one in another currency is paused instead of compared as a bare number."
+  },
+  "wnChangedPacing": {
+    "message": "Requests to the busy services wait between each other, and pause when Steam asks to slow down."
+  },
+  "wnChangedValue": {
+    "message": "Inventory and library value are sums of real prices (\"priced 37 of 412\"), not estimates."
+  },
+  "wnFixedUnknown": {
+    "message": "An item without a market price is \"unknown\" and gets no amount."
+  },
+  "wnFixedFees": {
+    "message": "Fees follow the wallet on the page. Without its data no net amount is shown."
+  },
+  "wnFixedUndercut": {
+    "message": "The undercut tool no longer takes your own listing or buy order for the lowest listing."
+  },
+  "popupUpdated": {
+    "message": "Updated to {0}"
+  },
+  "popupCloseSummary": {
+    "message": "Close the update summary"
+  },
+  "popupSum1": {
+    "message": "Sell desk: see what you receive before you sell. Nothing is listed from the extension."
+  },
+  "popupSum2": {
+    "message": "Trade offers: changes since you looked, and hold days."
+  },
+  "popupSum3": {
+    "message": "Wishlist drops since your last visit, market ledger, library insights."
+  },
+  "popupSum4": {
+    "message": "API keys now stay in this browser."
+  },
+  "wlMinDiscount": {
+    "message": "Min. discount %"
+  },
+  "wlDropsTitle": {
+    "message": "{0} cheaper since your visit on {1}:"
+  },
+  "wlDropsNone": {
+    "message": "Nothing got cheaper since your visit on {0}."
+  },
+  "libInsights": {
+    "message": "Insights"
+  },
+  "libHours": {
+    "message": "{0} h"
+  },
+  "libNeverPlayed": {
+    "message": "never played"
+  },
+  "libAndMore": {
+    "message": "and {0} more"
+  },
+  "libNeverN": {
+    "message": "Never played: {0}"
+  },
+  "libUnderHourN": {
+    "message": "Under 1 hour: {0}"
+  },
+  "libThisYearN": {
+    "message": "Played this year: {0}"
+  },
+  "libBacklog": {
+    "message": "Backlog"
+  },
+  "libMostPlayed": {
+    "message": "Most played"
+  },
+  "libPlayNext": {
+    "message": "What to play next"
+  },
+  "libPlayNextHint": {
+    "message": "Games with under an hour, the ones you touched most recently first."
+  },
+  "closeWord": {
+    "message": "Close"
+  },
+  "ledgerTitle": {
+    "message": "Market ledger"
+  },
+  "ledgerSummary": {
+    "message": "{0} rows of your history seen in this browser · bought {1} · sold {2} · fees {3} · result {4}"
+  },
+  "ledgerHint": {
+    "message": "Only rows you opened on Steam's \"My market history\" tab count. Sold is what buyers paid; fees use this wallet's default rate."
+  },
+  "ledgerOtherCurrency": {
+    "message": "Rows in {0} are kept but not added to these totals."
+  },
+  "ledgerForget": {
+    "message": "Forget the ledger"
+  },
+  "ledgerForgetConfirm": {
+    "message": "Delete the market ledger kept in this browser? Your history on Steam is not touched."
+  },
+  "ledgerDetails": {
+    "message": "By month and by item"
+  },
+  "ledgerByMonth": {
+    "message": "By month"
+  },
+  "ledgerByItem": {
+    "message": "By item"
+  },
+  "ledgerMonth": {
+    "message": "Month"
+  },
+  "ledgerItem": {
+    "message": "Item"
+  },
+  "ledgerBought": {
+    "message": "Bought"
+  },
+  "ledgerSold": {
+    "message": "Sold"
+  },
+  "ledgerFees": {
+    "message": "Fees"
+  },
+  "ledgerNet": {
+    "message": "Result"
+  },
+  "tradeHoldTitle": {
+    "message": "Trade hold"
+  },
+  "opt_showMarketLedger": {
+    "message": "Market ledger from your own market history (this browser)"
+  },
+  "opt_showLibraryInsights": {
+    "message": "Library insights (needs your Steam Web API key)"
+  },
+  "opt_compactMode": {
+    "message": "Compact mode: smaller panels and toolbars on Steam pages"
+  },
+  "extName": {
+    "message": "Steam Enhancer"
+  },
+  "extDesc": {
+    "message": "Clear Steam prices: price history, regional prices, wishlist table, market fees and trade offer changes."
+  },
+  "panelTitle": {
+    "message": "Steam Enhancer"
+  },
+  "lowestNow": {
+    "message": "Lowest now:"
+  },
+  "historicalLow": {
+    "message": "Historical low:"
+  },
+  "viewOnItad": {
+    "message": "View on ITAD"
+  },
+  "playingNow": {
+    "message": "Playing now:"
+  },
+  "achievements": {
+    "message": "Achievements:"
+  },
+  "dlcOwned": {
+    "message": "DLC owned:"
+  },
+  "regional": {
+    "message": "Regional:"
+  },
+  "reviews": {
+    "message": "Reviews:"
+  },
+  "cards": {
+    "message": "Cards:"
+  },
+  "links": {
+    "message": "Links:"
+  },
+  "community": {
+    "message": "Community:"
+  },
+  "addToWaitlist": {
+    "message": "Add to ITAD waitlist"
+  },
+  "yourNotes": {
+    "message": "Your notes:"
+  },
+  "notesPlaceholder": {
+    "message": "Private notes (saved locally)…"
+  },
+  "onWishlist": {
+    "message": "On your wishlist"
+  },
+  "owned": {
+    "message": "OWNED"
+  },
+  "wishlist": {
+    "message": "WISHLIST"
+  },
+  "ignored": {
+    "message": "IGNORED"
+  },
+  "earlyAccess": {
+    "message": "EARLY ACCESS"
+  },
+  "comingSoon": {
+    "message": "COMING SOON"
+  },
+  "priceDrop": {
+    "message": "PRICE DROP"
+  },
+  "valueMismatch": {
+    "message": "VALUE MISMATCH"
+  },
+  "drm": {
+    "message": "DRM:"
+  },
+  "topTags": {
+    "message": "Top tags:"
+  },
+  "exportCsv": {
+    "message": "Export CSV"
+  },
+  "exportJson": {
+    "message": "Export JSON"
+  },
+  "copyAsText": {
+    "message": "Copy as text"
+  },
+  "estimateValue": {
+    "message": "Estimate value"
+  },
+  "findDuplicates": {
+    "message": "Find duplicates"
+  },
+  "markDuplicates": {
+    "message": "Mark duplicates"
+  },
+  "cardSetProgress": {
+    "message": "Card set progress"
+  },
+  "filterByName": {
+    "message": "Filter by name…"
+  },
+  "tradeSummary": {
+    "message": "Trade summary (estimated)"
+  },
+  "youOffer": {
+    "message": "You offer"
+  },
+  "theyOffer": {
+    "message": "They offer"
+  },
+  "clearCache": {
+    "message": "Clear cache"
+  },
+  "viewOnMarket": {
+    "message": "View on Market"
+  },
+  "remainingCardDrops": {
+    "message": "Your remaining card drops"
+  },
+  "openStore": {
+    "message": "Open Steam Store"
+  },
+  "myWishlist": {
+    "message": "My Wishlist"
+  },
+  "myInventory": {
+    "message": "My Inventory"
+  },
+  "tShowLowest": {
+    "message": "Show lowest prices"
+  },
+  "tHighlightOwned": {
+    "message": "Highlight owned games"
+  },
+  "tHighlightWish": {
+    "message": "Highlight wishlisted"
+  },
+  "tHideIgnored": {
+    "message": "Hide ignored in search"
+  },
+  "tShowProton": {
+    "message": "Show ProtonDB rating"
+  },
+  "tShowRegional": {
+    "message": "Show regional prices"
+  },
+  "tNotifyDeals": {
+    "message": "Notify on wishlist deals"
+  },
+  "allSettings": {
+    "message": "All settings…"
+  },
+  "checkingDeals": {
+    "message": "Checking deals…"
+  },
+  "noDealData": {
+    "message": "No deal data"
+  },
+  "needsItadKeyMsg": {
+    "message": "Add a free IsThereAnyDeal API key to see prices."
+  },
+  "openOptionsLink": {
+    "message": "Open settings →"
+  },
+  "setPricePerAlerts": {
+    "message": "set per-price alerts"
+  },
+  "protonDbLabel": {
+    "message": "ProtonDB:"
+  },
+  "reportsWord": {
+    "message": "reports"
+  },
+  "hltbLabel": {
+    "message": "HowLongToBeat:"
+  },
+  "searchWord": {
+    "message": "Search"
+  },
+  "easiestWord": {
+    "message": "easiest"
+  },
+  "rarestWord": {
+    "message": "rarest"
+  },
+  "positiveWord": {
+    "message": "positive"
+  },
+  "negativeWord": {
+    "message": "negative"
+  },
+  "cardsMarket": {
+    "message": "Cards market"
+  },
+  "earlyAccessDesc": {
+    "message": "This game is in active development."
+  },
+  "comingSoonDesc": {
+    "message": "Not released yet."
+  },
+  "thirdPartyDrm": {
+    "message": "3rd-party DRM"
+  },
+  "reloadWithFilter": {
+    "message": "Reload with filter:"
+  },
+  "allLanguages": {
+    "message": "All languages"
+  },
+  "recentOnly": {
+    "message": "Recent only"
+  },
+  "positiveOnly": {
+    "message": "Positive only"
+  },
+  "negativeOnly": {
+    "message": "Negative only"
+  },
+  "minHrsPlaceholder": {
+    "message": "min hrs"
+  },
+  "minWordsPlaceholder": {
+    "message": "min words"
+  },
+  "anyRecommendation": {
+    "message": "Any recommendation"
+  },
+  "recommendedOnly": {
+    "message": "Recommended only"
+  },
+  "notRecommendedOnly": {
+    "message": "Not recommended only"
+  },
+  "applyWord": {
+    "message": "Apply"
+  },
+  "resetWord": {
+    "message": "Reset"
+  },
+  "alreadyOwnedInPackage": {
+    "message": "Already owned in package:"
+  },
+  "lowWord": {
+    "message": "low"
+  },
+  "priceHistoryLabel": {
+    "message": "Price history:"
+  },
+  "boosterPackCreator": {
+    "message": "Booster pack creator"
+  },
+  "foilCards": {
+    "message": "Foil cards"
+  },
+  "bundleMath": {
+    "message": "Bundle math:"
+  },
+  "itemsSeparately": {
+    "message": "items separately"
+  },
+  "vsBundle": {
+    "message": "vs bundle"
+  },
+  "saveWord": {
+    "message": "SAVE"
+  },
+  "inBundle": {
+    "message": "in bundle"
+  },
+  "bundleNotCheaper": {
+    "message": "bundle is not cheaper here"
+  },
+  "alertMeAt": {
+    "message": "Alert me at:"
+  },
+  "alertMeAtPlaceholder": {
+    "message": "alert me at…"
+  },
+  "alertCheckedHourly": {
+    "message": "checked hourly — enable in Options → Notifications"
+  },
+  "mostHelpfulReview": {
+    "message": "Most helpful review"
+  },
+  "foundHelpfulWord": {
+    "message": "found it helpful"
+  },
+  "possibleReviewBomb": {
+    "message": "POSSIBLE REVIEW BOMB"
+  },
+  "last3Days": {
+    "message": "last 3 days"
+  },
+  "negativeVs": {
+    "message": "negative vs"
+  },
+  "baselineWord": {
+    "message": "baseline"
+  },
+  "ownedByFriends": {
+    "message": "Owned by friends:"
+  },
+  "ofWord": {
+    "message": "of"
+  },
+  "friendsCheckedSampled": {
+    "message": "friends checked (sampled, private profiles excluded)"
+  },
+  "sinceLastVisit": {
+    "message": "since your last visit"
+  },
+  "bundleSavings": {
+    "message": "Bundle savings"
+  },
+  "hideForeverTitle": {
+    "message": "Hide forever (extension blocklist)"
+  },
+  "copiedToClipboard": {
+    "message": "Copied wishlist to clipboard."
+  },
+  "vsLow": {
+    "message": "vs low"
+  },
+  "atTarget": {
+    "message": "AT TARGET"
+  },
+  "marketQuickTools": {
+    "message": "Market quick tools"
+  },
+  "undercutBtn": {
+    "message": "Undercut"
+  },
+  "copyHashBtn": {
+    "message": "Copy hash name"
+  },
+  "openSteamDbBtn": {
+    "message": "Open SteamDB"
+  },
+  "salesSummaryBtn": {
+    "message": "Sales summary"
+  },
+  "buyOrderHelperBtn": {
+    "message": "Buy-order helper"
+  },
+  "currencyConverter": {
+    "message": "Currency converter"
+  },
+  "convertBtn": {
+    "message": "Convert"
+  },
+  "priceHistoryChart": {
+    "message": "Market price history"
+  },
+  "needsLoginForChart": {
+    "message": "Sign in to Steam to see this chart."
+  },
+  "valueHistoryBtn": {
+    "message": "Value history"
+  },
+  "sortByValueBtn": {
+    "message": "Sort by value ↓"
+  },
+  "groupByTypeBtn": {
+    "message": "Group by type"
+  },
+  "rarityBreakdownBtn": {
+    "message": "Rarity/quality breakdown"
+  },
+  "selectItemsBtn": {
+    "message": "Select items"
+  },
+  "selectingBtn": {
+    "message": "Selecting… (click to stop)"
+  },
+  "cs2StickerBtn": {
+    "message": "CS2 sticker links"
+  },
+  "exportJsonBtn": {
+    "message": "Export JSON"
+  },
+  "checkSteamRep": {
+    "message": "Check on SteamRep"
+  },
+  "holdToConfirmTitle": {
+    "message": "Hold for 2 seconds, then let go, to unlock Steam's own button"
+  },
+  "holdToConfirmTrade": {
+    "message": "Hold to unlock Steam's button"
+  },
+  "useNormalButton": {
+    "message": "use normal button"
+  },
+  "countingItems": {
+    "message": "Counting items…"
+  },
+  "itemsWord": {
+    "message": "items"
+  },
+  "reviewCarefully": {
+    "message": "Review carefully before accepting."
+  },
+  "libraryLastSeen": {
+    "message": "Library (last seen):"
+  },
+  "gamesWord": {
+    "message": "games"
+  },
+  "hoursTotal": {
+    "message": "hours total"
+  },
+  "mediaLabel": {
+    "message": "Media:"
+  },
+  "badgesLabel": {
+    "message": "Badges:"
+  },
+  "badgesWord": {
+    "message": "badges"
+  },
+  "libraryWord": {
+    "message": "Library"
+  },
+  "sortPlaytimeDesc": {
+    "message": "Sort: playtime ↓"
+  },
+  "neverPlayedFirst": {
+    "message": "Never played first"
+  },
+  "sortAZ": {
+    "message": "A → Z"
+  },
+  "showUnplayedOnly": {
+    "message": "Show unplayed only"
+  },
+  "estimateLibraryValue": {
+    "message": "Estimate library value"
+  },
+  "badgeSummaryThisPage": {
+    "message": "badge summary (this page)"
+  },
+  "badgesShown": {
+    "message": "badges shown"
+  },
+  "withProgress": {
+    "message": "with progress"
+  },
+  "totalWord": {
+    "message": "total"
+  },
+  "closestToNextLevel": {
+    "message": "Closest to next level:"
+  },
+  "fabTitle": {
+    "message": "Steam Enhancer settings"
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Steam Enhancer"
+  },
+  "netWord": {
+    "message": "you get"
+  },
+  "invReadFailed": {
+    "message": "Could not read inventory."
+  },
+  "invNoDuplicates": {
+    "message": "No duplicates."
+  },
+  "invMarkedDuplicates": {
+    "message": "Marked {0} duplicate tiles in amber."
+  },
+  "invNoCards": {
+    "message": "No trading cards in current inventory view."
+  },
+  "invNoTiles": {
+    "message": "No inventory tiles found."
+  },
+  "invPricingForSort": {
+    "message": "Pricing tiles for sort (first 60)…"
+  },
+  "invSorted": {
+    "message": "Sorted the first {0} items by the value of the whole stack; {1} have a price. Those without a price come after them."
+  },
+  "invGrouped": {
+    "message": "Grouped {0} tiles into {1} type(s): {2}"
+  },
+  "invNoRarity": {
+    "message": "No rarity/quality tags found on items in this inventory."
+  },
+  "invSelectionOn": {
+    "message": "Selection mode on — {0} selected"
+  },
+  "invNoneSelected": {
+    "message": "No items selected. Click \"Select items\", then tick items."
+  },
+  "invNoneMarketableSelected": {
+    "message": "None of the selected items are marketable."
+  },
+  "invFewSnapshots": {
+    "message": "Only {0} full value(s) saved so far. Each time \"Estimate value\" finishes pricing every item, one is saved."
+  },
+  "invSnapshotsRecorded": {
+    "message": "{0} snapshots recorded from your own \"Estimate value\" clicks on this page."
+  },
+  "invNoStickers": {
+    "message": "No stickers visible (open your CS2 inventory)."
+  },
+  "invNoMarketable": {
+    "message": "No marketable items in current view."
+  },
+  "libTotalHours": {
+    "message": "Total: {0} hours"
+  },
+  "libValueFailed": {
+    "message": "Could not price any sampled games (all free-to-play or unavailable in {0}?)."
+  },
+  "mktNoListing": {
+    "message": "No listing found."
+  },
+  "mktLowestListing": {
+    "message": "Lowest listing: {0}"
+  },
+  "mktUndercutRow": {
+    "message": "-{0} → list {1} (you get ~{2})"
+  },
+  "mktCopied": {
+    "message": "Copied: {0}"
+  },
+  "mktFetching": {
+    "message": "Fetching…"
+  },
+  "mktFetchFailed": {
+    "message": "Could not fetch."
+  },
+  "mktLowestListed": {
+    "message": "Lowest listed: {0}"
+  },
+  "mktMedian24": {
+    "message": "Median (24h): {0}"
+  },
+  "mktVolume24": {
+    "message": "Volume (24h): {0}"
+  },
+  "mktFetchingOrderBook": {
+    "message": "Fetching order book…"
+  },
+  "mktOrderBookFailed": {
+    "message": "Could not fetch order book."
+  },
+  "mktHighestBuy": {
+    "message": "Highest buy order: {0} ({1} orders)"
+  },
+  "mktLowestSell": {
+    "message": "Lowest sell listing: {0} ({1} listings)"
+  },
+  "mktSuggestedBuy": {
+    "message": "Suggested: place buy order at {0}"
+  },
+  "mktSuggestedBuyWhy": {
+    "message": " to lead the current queue by the minimum increment."
+  },
+  "mktSpread": {
+    "message": "Spread: {0}"
+  },
+  "mktConverting": {
+    "message": "Converting…"
+  },
+  "mktConvertFailed": {
+    "message": "Conversion failed (no rate)."
+  },
+  "tradeNone": {
+    "message": "{0}: (none)"
+  },
+  "tradeUnmarketable": {
+    "message": "(unmarketable item)"
+  },
+  "discNoReplyBox": {
+    "message": "No reply box found on this page."
+  },
+  "obStep1Title": {
+    "message": "Browse any game page"
+  },
+  "obStep1Desc": {
+    "message": "Lowest price, historical low, ProtonDB rating, DLC ownership and more show up automatically in a panel."
+  },
+  "obStep2Title": {
+    "message": "Highlight owned/wishlisted games"
+  },
+  "obStep2Desc": {
+    "message": "Search and store lists mark games you own, have wishlisted, or are ignoring — with an option to hide any of them."
+  },
+  "obStep3Title": {
+    "message": "Market & inventory tools"
+  },
+  "obStep3Desc": {
+    "message": "Open your Steam Market or Inventory page for net-after-fee pricing, value estimates, sort/group tiles, and more."
+  },
+  "obStep4Title": {
+    "message": "Everything is toggleable"
+  },
+  "obStep4Desc": {
+    "message": "Click the floating \"SE\" badge (bottom-right of any Steam page) any time to open full settings."
+  },
+  "wlPanelTitle": {
+    "message": "Steam Enhancer — Wishlist"
+  },
+  "wlLoading": {
+    "message": "Loading wishlist…"
+  },
+  "wlLoadingDetails": {
+    "message": "Loading store details {0}/{1}…"
+  },
+  "wlLoadingPrices": {
+    "message": "Looking up historical lows…"
+  },
+  "wlPrivateOrEmpty": {
+    "message": "This wishlist is private or empty."
+  },
+  "wlNoOwner": {
+    "message": "Couldn't tell whose wishlist this is."
+  },
+  "wlSummary": {
+    "message": "{0} games · {1} now · {2} at full price"
+  },
+  "wlOnSale": {
+    "message": "{0} on sale"
+  },
+  "wlAtLow": {
+    "message": "{0} at historical low"
+  },
+  "wlAtTarget": {
+    "message": "{0} at your target"
+  },
+  "wlSearch": {
+    "message": "Search…"
+  },
+  "wlReverse": {
+    "message": "Reverse order"
+  },
+  "wlSortPriority": {
+    "message": "Your order"
+  },
+  "wlSortPrice": {
+    "message": "Price"
+  },
+  "wlSortDiscount": {
+    "message": "Discount"
+  },
+  "wlSortVsLow": {
+    "message": "Closest to historical low"
+  },
+  "wlSortReviews": {
+    "message": "Reviews"
+  },
+  "wlSortAdded": {
+    "message": "Recently added"
+  },
+  "wlSortReleased": {
+    "message": "Release date"
+  },
+  "wlSortName": {
+    "message": "Name"
+  },
+  "wlOnSaleOnly": {
+    "message": "On sale"
+  },
+  "wlAtLowOnly": {
+    "message": "At historical low"
+  },
+  "wlAtTargetOnly": {
+    "message": "At my target"
+  },
+  "wlMaxPrice": {
+    "message": "Max price"
+  },
+  "wlColGame": {
+    "message": "Game"
+  },
+  "wlColPrice": {
+    "message": "Price"
+  },
+  "wlColDiscount": {
+    "message": "Discount"
+  },
+  "wlColLow": {
+    "message": "Historical low"
+  },
+  "wlColVsLow": {
+    "message": "vs low"
+  },
+  "wlColReviews": {
+    "message": "Reviews"
+  },
+  "wlColDeck": {
+    "message": "Steam Deck"
+  },
+  "wlColTarget": {
+    "message": "Alert at"
+  },
+  "wlColAdded": {
+    "message": "Added"
+  },
+  "wlNoMatches": {
+    "message": "No games match these filters."
+  },
+  "wlShowing": {
+    "message": "Showing {0} of {1}"
+  },
+  "wlShowMore": {
+    "message": "Show {0} more"
+  },
+  "wlFree": {
+    "message": "Free"
+  },
+  "wlLowNow": {
+    "message": "LOW NOW"
+  },
+  "deckVerified": {
+    "message": "Verified"
+  },
+  "deckPlayable": {
+    "message": "Playable"
+  },
+  "deckUnsupported": {
+    "message": "Unsupported"
+  },
+  "range3M": {
+    "message": "3M"
+  },
+  "range1Y": {
+    "message": "1Y"
+  },
+  "rangeALL": {
+    "message": "All"
+  },
+  "chartFromVisits": {
+    "message": "From your own visits to this page (add an IsThereAnyDeal key in Options for full history)."
+  },
+  "regionYou": {
+    "message": "you"
+  },
+  "regionNote": {
+    "message": "Converted to {0} at today's exchange rate. Buying from another region's store usually isn't allowed by Steam."
+  },
+  "healthMissNote": {
+    "message": "Steam Enhancer couldn't find its place on this page ({0}). Steam may have changed it."
+  },
+  "healthReport": {
+    "message": "Report a problem"
+  },
+  "healthDismiss": {
+    "message": "Dismiss"
+  },
+  "healthFeatureStorePanel": {
+    "message": "game page panel"
+  },
+  "healthFeatureWishlist": {
+    "message": "wishlist panel"
+  },
+  "healthFeatureMarketItem": {
+    "message": "market item tools"
+  },
+  "healthFeatureInventory": {
+    "message": "inventory toolbar"
+  },
+  "optSecHelp": {
+    "message": "Help & report"
+  },
+  "optHelpHint": {
+    "message": "If something doesn't work, copy this report and paste it into an issue. It lists only the version, your browser, which settings you changed and which tools couldn't find their place on a page. No addresses, names, keys or Steam ids. Nothing is sent anywhere."
+  },
+  "optReportCopy": {
+    "message": "Copy report"
+  },
+  "optReportCopied": {
+    "message": "Copied"
+  },
+  "optReportIssue": {
+    "message": "Open an issue on GitHub"
+  },
+  "moreFromSolvaris": {
+    "message": "More from Solvaris"
+  },
+  "supportProject": {
+    "message": "Support this project"
+  },
+  "popupReport": {
+    "message": "Report a problem"
+  },
+  "keepNLabel": {
+    "message": "Keep of each:"
+  },
+  "keepNTitle": {
+    "message": "How many copies of each item to keep when picking spares"
+  },
+  "itadUnavailable": {
+    "message": "IsThereAnyDeal isn't answering right now. Try again later."
+  },
+  "protonUnavailable": {
+    "message": "isn't answering right now"
+  },
+  "fxUnavailable": {
+    "message": "Exchange rates aren't available right now, so the regional prices can't be compared."
+  },
+  "itemNotePlaceholder": {
+    "message": "Private note about this item (saved in this browser)…"
+  },
+  "notifNearLow": {
+    "message": "Near its historical low"
+  },
+  "notifNearLowMsg": {
+    "message": "{0} (lowest ever {1})"
+  },
+  "optNearLow": {
+    "message": "Also alert when a wishlisted game is within this many % of its historical low (0 = off)"
+  },
+  "optNearLowHint": {
+    "message": "Uses the Steam historical low from IsThereAnyDeal; a game already announced as a deal is not announced twice."
+  },
+  "optRegions": {
+    "message": "Regions for regional prices (optional)"
+  },
+  "optRegionsHint": {
+    "message": "Two-letter country codes separated by commas, e.g. us, de, pl, tr, br (up to 15). Leave empty for the built-in twelve."
+  },
+  "muteAlerts": {
+    "message": "Mute alerts for this game"
+  },
+  "unmuteAlerts": {
+    "message": "Alerts muted — click to turn back on"
+  },
+  "priceStatsDropped": {
+    "message": "Price dropped on {0} ({1} days ago)."
+  },
+  "priceStatsHeld": {
+    "message": "Same price for {0} days. Last drop: {1} ({2} days ago)."
+  },
+  "priceStatsNoDrop": {
+    "message": "Same price for {0} days; no drop in the history we have."
+  },
+  "achAllList": {
+    "message": "All achievements ({0})"
+  },
+  "achHidden": {
+    "message": "hidden"
+  },
+  "achShowingFirst": {
+    "message": "Showing the first {0} of {1}."
+  },
+  "friendsChecking": {
+    "message": "checking friends… {0}/{1}"
+  },
+  "optFriendsToCheck": {
+    "message": "How many friends \"owned by friends\" checks (5–100)"
+  },
+  "optFriendsToCheckHint": {
+    "message": "More friends means more requests the first time; each friend is remembered for 6 hours."
+  },
+  "opt_showFab": {
+    "message": "Show the floating \"SE\" badge on Steam pages"
+  },
+  "opt_showFloatingTools": {
+    "message": "Show the floating tool panels on pages Steam rebuilt (library bar, Market Beta tools)"
+  },
+  "ctxSearchItad": {
+    "message": "Find lowest price on IsThereAnyDeal"
+  },
+  "ctxSearchSteamDb": {
+    "message": "Search on SteamDB"
+  },
+  "ctxSearchProtonDb": {
+    "message": "Check ProtonDB rating"
+  },
+  "myListingsTitle": {
+    "message": "My listings:"
+  },
+  "checkListingsBtn": {
+    "message": "Check prices"
+  },
+  "myListingsSummary": {
+    "message": "{0} listings on this page · you'd receive {1}"
+  },
+  "checkingListings": {
+    "message": "Checking {0}/{1}…"
+  },
+  "listingsChecked": {
+    "message": "Checked {0} of {2} listings · {1} undercut"
+  },
+  "listingLowest": {
+    "message": "LOWEST"
+  },
+  "listingUndercut": {
+    "message": "UNDERCUT by {0}"
+  },
+  "recentAlerts": {
+    "message": "Recent alerts"
+  },
+  "cacheCleared": {
+    "message": "Cleared!"
+  },
+  "notifWishlistDeal": {
+    "message": "Wishlist deal: -{0}%"
+  },
+  "notifFreePromo": {
+    "message": "Free for a limited time!"
+  },
+  "notifPriceAlert": {
+    "message": "Price alert hit"
+  },
+  "notifPriceAlertMsg": {
+    "message": "{0} at {1} (your target: {2})"
+  },
+  "optSearch": {
+    "message": "Search settings…"
+  },
+  "optFooterUnofficial": {
+    "message": "Steam Enhancer is an unofficial enhancement tool. Not affiliated with Valve or Steam."
+  },
+  "optSourceLink": {
+    "message": "Source on GitHub"
+  },
+  "optSecPrices": {
+    "message": "Prices & keys"
+  },
+  "optSecStore": {
+    "message": "Store pages"
+  },
+  "optSecLists": {
+    "message": "Search, lists & wishlist"
+  },
+  "optSecMarket": {
+    "message": "Market, inventory & trades"
+  },
+  "optSecCommunity": {
+    "message": "Profiles & library"
+  },
+  "optSecNotify": {
+    "message": "Notifications"
+  },
+  "optSecAdvanced": {
+    "message": "Advanced"
+  },
+  "optSecPresets": {
+    "message": "Presets"
+  },
+  "optSecBackup": {
+    "message": "Backup & reset"
+  },
+  "optItadKey": {
+    "message": "IsThereAnyDeal API key (needed for prices)"
+  },
+  "optItadKeyHint": {
+    "message": "Every price lookup (lowest price, historical low, price history, wishlist and search tags, deal alerts) needs a free key since IsThereAnyDeal changed their API. Register a free app at [isthereanydeal.com/apps/my/](https://isthereanydeal.com/apps/my/) and paste its key here. It stays in your browser and goes only to api.isthereanydeal.com."
+  },
+  "optItadKeyPlaceholder": {
+    "message": "paste your free ITAD app key"
+  },
+  "optCountry": {
+    "message": "Country for prices"
+  },
+  "optCountryHint": {
+    "message": "Two letters, e.g. IL or DE. Leave empty to use the country Steam shows you."
+  },
+  "optAuto": {
+    "message": "auto"
+  },
+  "optDisplayCurrency": {
+    "message": "Display currency (optional)"
+  },
+  "optDisplayCurrencyHint": {
+    "message": "Three letters, e.g. ILS or EUR. Prices also show converted into this currency, and regional prices are compared in it."
+  },
+  "optSteamKey": {
+    "message": "Your Steam Web API key (optional)"
+  },
+  "optSteamKeyHint": {
+    "message": "For how many friends own a game, your achievement progress, and your whole library with playtime. Get your own free key at [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey). It stays in your browser and goes only to api.steampowered.com."
+  },
+  "optDealThreshold": {
+    "message": "Minimum discount for wishlist deal alerts (%)"
+  },
+  "optQuietFrom": {
+    "message": "Quiet hours from"
+  },
+  "optQuietTo": {
+    "message": "Quiet hours until"
+  },
+  "optQuietHint": {
+    "message": "During these hours alerts only collect in the toolbar popup, without a system notification. Leave empty to turn off."
+  },
+  "optCustomCss": {
+    "message": "Custom CSS for Steam pages"
+  },
+  "optCustomCssHint": {
+    "message": "Added to every Steam store and community page. Kept in this browser only (not synced)."
+  },
+  "optPresetsHint": {
+    "message": "A preset switches the on/off options below in one go. Keys, country and other values aren't touched."
+  },
+  "presetMinimal": {
+    "message": "Minimal"
+  },
+  "presetDeals": {
+    "message": "Deal hunter"
+  },
+  "presetTrader": {
+    "message": "Trader"
+  },
+  "presetEverything": {
+    "message": "Everything"
+  },
+  "optPresetConfirm": {
+    "message": "Switch to the \"{0}\" preset? This changes which features are on."
+  },
+  "optBackupHint": {
+    "message": "The backup file holds your settings, notes, alert prices, hidden games and the histories this extension keeps. API keys are left out unless you tick the box. Importing it on another browser restores all of it."
+  },
+  "optExport": {
+    "message": "Export backup"
+  },
+  "optImport": {
+    "message": "Import backup"
+  },
+  "optClearCache": {
+    "message": "Clear cache"
+  },
+  "optClearBlocklist": {
+    "message": "Show hidden games again"
+  },
+  "optReset": {
+    "message": "Reset settings"
+  },
+  "optShow": {
+    "message": "Show"
+  },
+  "optHide": {
+    "message": "Hide"
+  },
+  "optSaved": {
+    "message": "Saved"
+  },
+  "optSaveFailed": {
+    "message": "Couldn't save: {0}"
+  },
+  "optResetConfirm": {
+    "message": "Reset all settings to their defaults? Your API keys are kept."
+  },
+  "optResetDone": {
+    "message": "Settings reset"
+  },
+  "optCacheCleared": {
+    "message": "Cache cleared"
+  },
+  "optClearBlocklistConfirm": {
+    "message": "Show all the games you hid with ✕ in search again?"
+  },
+  "optBlocklistCleared": {
+    "message": "Hidden games are visible again"
+  },
+  "optExported": {
+    "message": "Backup downloaded"
+  },
+  "optNotABackup": {
+    "message": "This isn't a Steam Enhancer backup file."
+  },
+  "optImportConfirm": {
+    "message": "Import this backup? It replaces your current settings and saved data."
+  },
+  "optImported": {
+    "message": "Imported. Reload Steam tabs to apply."
+  },
+  "optImportFailed": {
+    "message": "Import failed: {0}"
+  },
+  "opt_showLowestPrice": {
+    "message": "Lowest current price across stores"
+  },
+  "opt_showPriceHistory": {
+    "message": "Historical low and price-history chart"
+  },
+  "opt_showRegionalPricing": {
+    "message": "Regional prices, converted (slower)"
+  },
+  "opt_showStorePriceAlerts": {
+    "message": "\"Alert me at\" price field on store pages"
+  },
+  "opt_showBundleSavings": {
+    "message": "Bundle vs. buying separately"
+  },
+  "opt_showSteamDBLink": {
+    "message": "Links to SteamDB, Barter.vg, SteamCharts"
+  },
+  "opt_showProtonDB": {
+    "message": "ProtonDB rating (Linux / Steam Deck)"
+  },
+  "opt_showHowLongToBeat": {
+    "message": "HowLongToBeat link"
+  },
+  "opt_showPlayersOnline": {
+    "message": "Players online now"
+  },
+  "opt_showAchievementStats": {
+    "message": "Achievement stats"
+  },
+  "opt_showDlcCheck": {
+    "message": "Mark DLC you own"
+  },
+  "opt_showCardSetValue": {
+    "message": "Trading card links"
+  },
+  "opt_showReviewBreakdown": {
+    "message": "Review breakdown (positive / negative)"
+  },
+  "opt_showLiveReviewFilters": {
+    "message": "Review filter (hours played, length) on a sample of reviews"
+  },
+  "opt_showBestReview": {
+    "message": "Most helpful review snippet"
+  },
+  "opt_showReviewBombDetector": {
+    "message": "Flag possible review-bombing"
+  },
+  "opt_highlightOwned": {
+    "message": "Highlight games you own"
+  },
+  "opt_highlightWishlist": {
+    "message": "Highlight wishlisted games"
+  },
+  "opt_highlightIgnored": {
+    "message": "Highlight ignored games"
+  },
+  "opt_hideOwnedInSearch": {
+    "message": "Hide owned games in search"
+  },
+  "opt_hideIgnoredInSearch": {
+    "message": "Hide ignored games in search"
+  },
+  "opt_enableWishlistExport": {
+    "message": "Wishlist panel (table, filters, export)"
+  },
+  "opt_enableMarketTools": {
+    "message": "Market tools (net price, undercut, my listings)"
+  },
+  "opt_showBuyOrderHelper": {
+    "message": "Buy-order helper"
+  },
+  "opt_enableInventoryTools": {
+    "message": "Inventory tools"
+  },
+  "opt_enableQuickSell": {
+    "message": "Sell desk: fee and price calculator"
+  },
+  "opt_showTileSortGroup": {
+    "message": "Sort and group inventory items"
+  },
+  "opt_enableTradeOfferTools": {
+    "message": "Trade offer value summary"
+  },
+  "opt_showTradeHistory": {
+    "message": "Remember offers viewed per partner (this browser)"
+  },
+  "opt_showLibraryValue": {
+    "message": "Library value estimate (/games page)"
+  },
+  "opt_showBadgeTracker": {
+    "message": "Badge progress summary (/badges page)"
+  },
+  "opt_showMediaShortcuts": {
+    "message": "Screenshots / artwork shortcuts on profiles"
+  },
+  "opt_showFriendsOwnership": {
+    "message": "How many friends own a game (needs your Steam key)"
+  },
+  "opt_notifyWishlistDeals": {
+    "message": "Notify about wishlist deals (hourly)"
+  },
+  "opt_notifyStorePriceAlerts": {
+    "message": "Notify when an alert price is reached"
+  },
+  "opt_notifyFreePromos": {
+    "message": "Notify when a game is free for a limited time"
+  },
+  "myAchievements": {
+    "message": "Your achievements:"
+  },
+  "perfectGame": {
+    "message": "100%"
+  },
+  "opt_showDeckBadge": {
+    "message": "Steam Deck compatibility"
+  },
+  "stopWord": {
+    "message": "Stop"
+  },
+  "continueWord": {
+    "message": "Continue"
+  },
+  "pricePageBtn": {
+    "message": "Price this page"
+  },
+  "pricingPage": {
+    "message": "Asked Steam for {0} of {1} prices on this page."
+  },
+  "selectSparesBtn": {
+    "message": "Select spares"
+  },
+  "steamBusy": {
+    "message": "Steam asked us to slow down. Try again after {0}."
+  },
+  "invValueKnown": {
+    "message": "Known value {0} · priced {1} of {2} items"
+  },
+  "removeOneBtn": {
+    "message": "Remove"
+  },
+  "confirmRemoveOne": {
+    "message": "Take \"{0}\" ({1}) off the market?"
+  },
+  "removedOne": {
+    "message": "Steam accepted the removal of \"{0}\". Reload the page to see the current list."
+  },
+  "removeUnclear": {
+    "message": "No clear answer from Steam about \"{0}\". Reload the page to check whether it is still listed."
+  },
+  "mktNoFees": {
+    "message": "This page doesn't show your wallet's fees, so no net amount is calculated."
+  },
+  "deskTitle": {
+    "message": "Sell desk"
+  },
+  "deskOpenBtn": {
+    "message": "Open sell desk"
+  },
+  "deskOneBtn": {
+    "message": "What would I get?"
+  },
+  "deskClose": {
+    "message": "Close"
+  },
+  "deskIntro": {
+    "message": "This only calculates. Nothing is listed from here: copy the price and sell in Steam's own window."
+  },
+  "deskNoWallet": {
+    "message": "This page doesn't show your wallet's currency and fees, so nothing is calculated. Reload the inventory page while signed in."
+  },
+  "deskNotYours": {
+    "message": "The sell desk works only in your own inventory."
+  },
+  "deskSkipped": {
+    "message": "{0} selected item(s) left out: not marketable, or no longer in this inventory."
+  },
+  "deskSelectionChanged": {
+    "message": "The open item changed. Pick the item and try again."
+  },
+  "deskUnknown": {
+    "message": "unknown"
+  },
+  "deskCopy": {
+    "message": "Copy price"
+  },
+  "deskCopied": {
+    "message": "Copied {0}"
+  },
+  "deskCopyFailed": {
+    "message": "The browser didn't allow copying."
+  },
+  "deskRefresh": {
+    "message": "Refresh price"
+  },
+  "deskCopyId": {
+    "message": "Copy #{0}"
+  },
+  "deskHave": {
+    "message": "{0} in this stack"
+  },
+  "deskQuantity": {
+    "message": "Quantity"
+  },
+  "deskStart": {
+    "message": "Start from"
+  },
+  "deskMatch": {
+    "message": "Cheapest listing"
+  },
+  "deskUnder": {
+    "message": "One step below cheapest"
+  },
+  "deskTopBuyer": {
+    "message": "Highest buy order"
+  },
+  "deskManual": {
+    "message": "My own price"
+  },
+  "deskBuyerPrice": {
+    "message": "Buyer pays"
+  },
+  "deskFee": {
+    "message": "Fees"
+  },
+  "deskBuyerPays": {
+    "message": "Buyer pays"
+  },
+  "deskYouGet": {
+    "message": "You receive"
+  },
+  "deskLowest": {
+    "message": "Cheapest"
+  },
+  "deskHighestBuy": {
+    "message": "Highest buy"
+  },
+  "deskUsual": {
+    "message": "Usual (median)"
+  },
+  "deskAsking": {
+    "message": "Asking Steam…"
+  },
+  "deskFailed": {
+    "message": "Steam gave no price. Nothing is assumed; try again or type your own."
+  },
+  "deskNoPrice": {
+    "message": "No price, so nothing is calculated. Type a price such as 1.25."
+  },
+  "deskBadQuantity": {
+    "message": "Quantity must be a whole number from 1 to {0}."
+  },
+  "deskTooLow": {
+    "message": "This price is too low to cover Steam's fees."
+  },
+  "deskRounded": {
+    "message": "Steam can't charge exactly {0}; the nearest price below is {1}."
+  },
+  "deskBelowUsual": {
+    "message": "{0}% below the usual price"
+  },
+  "deskNoUsual": {
+    "message": "No usual price to compare with"
+  },
+  "deskTotal": {
+    "message": "You would receive {0} for all {2} item lines"
+  },
+  "deskTotalPartial": {
+    "message": "Partial: {0} for {1} of {2} item lines. The others have no amount."
+  },
+  "deskTotalNone": {
+    "message": "No total yet."
+  },
+  "deskOld": {
+    "message": "Price is over a minute old"
+  },
+  "deskFresh": {
+    "message": "Price checked just now"
+  },
+  "tradeChanged": {
+    "message": "This offer changed since you looked"
+  },
+  "tradeSeen": {
+    "message": "I've seen it"
+  },
+  "tradeAdded": {
+    "message": "added: {0}"
+  },
+  "tradeRemoved": {
+    "message": "removed: {0}"
+  },
+  "tradeSwapped": {
+    "message": "replaced by a different copy with the same name: {0}"
+  },
+  "tradeAmount": {
+    "message": "quantity changed: {0}, from {1} to {2}"
+  },
+  "tradeKnownValue": {
+    "message": "known value"
+  },
+  "tradeNoPrice": {
+    "message": "{0} without a price"
+  },
+  "tradeUntradable": {
+    "message": "{0} marked untradable"
+  },
+  "tradePartial": {
+    "message": "Some items have no price, so the two sides can't be compared."
+  },
+  "tradePriorCount": {
+    "message": "You looked at {0} earlier offer(s) with this partner in this browser."
+  },
+  "tradeFlagGiveOnly": {
+    "message": "You give items and get nothing back."
+  },
+  "tradeFlagSameName": {
+    "message": "Both sides have an item with the same name. They are different copies; compare them."
+  },
+  "tradeFlagOneForMany": {
+    "message": "You give one valuable item for many cheap ones."
+  },
+  "holdKeep": {
+    "message": "Keep holding…"
+  },
+  "obStartNow": {
+    "message": "Start now"
+  },
+  "obAddKey": {
+    "message": "Add a free price key"
+  },
+  "lowestSeen": {
+    "message": "Lowest you've seen here since {0}: {1}"
+  },
+  "targetPaused": {
+    "message": "Paused: this target is in {0}, and the store now shows another currency. Enter it again to use it."
+  },
+  "libValueKnown": {
+    "message": "Known value {0} at current prices · {1} of {2} games priced"
+  },
+  "optIncludeKeys": {
+    "message": "Include my API keys in the file (anyone with the file can read them)"
+  },
+  "optExportedKeys": {
+    "message": "Exported with your API keys. Keep the file private."
+  },
+  "optCheckKey": {
+    "message": "Check key"
+  },
+  "optKeyChecking": {
+    "message": "Checking…"
+  },
+  "optKeyWorks": {
+    "message": "The key works."
+  },
+  "optKeyRejected": {
+    "message": "IsThereAnyDeal refused this key."
+  },
+  "optKeyNoAnswer": {
+    "message": "No clear answer from IsThereAnyDeal. Try again later."
+  },
+  "optKeyMissing": {
+    "message": "Paste a key first."
+  },
+  "popupNoAccess": {
+    "message": "The browser is not letting this extension work on Steam pages."
+  },
+  "popupGrant": {
+    "message": "Allow access to Steam"
+  },
+  "holdRelease": {
+    "message": "Now let go"
+  },
+  "tradeGiveMore": {
+    "message": "You give {0} more than you get"
+  },
+  "tradeGetMore": {
+    "message": "You get {0} more than you give"
+  },
+  "tradeEven": {
+    "message": "Both sides have the same known value"
+  },
+  "deskHaveUnknown": {
+    "message": "stack size unknown"
+  },
+  "invPartLoaded": {
+    "message": "(Steam has loaded only {0} of {1} items)"
+  },
+  "removeNoPrice": {
+    "message": "The name or price of this listing can't be read, so it isn't removed from here. Use Steam's own button."
+  },
+  "libPlayed": {
+    "message": "{0} hours played · {1} never played"
+  },
+  "itadCredit": {
+    "message": "Price history and lows: IsThereAnyDeal"
+  },
+  "wlSortLabel": {
+    "message": "Sort by"
+  },
+  "chartSpoken": {
+    "message": "Price chart from {0} to {1}. Lowest {2} on {3}, last {4}."
+  }
+}

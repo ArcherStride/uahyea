@@ -1,0 +1,178 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "version": "2.0.0",
+  "description": "__MSG_extDesc__",
+  "author": "Steam Enhancer Contributors",
+  "default_locale": "en",
+  "minimum_chrome_version": "111",
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "action": {
+    "default_title": "Steam Enhancer",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "options_ui": {
+    "page": "src/options/options.html",
+    "open_in_tab": true
+  },
+
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+
+  "commands": {
+    "toggle-panel": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "__MSG_cmdTogglePanel__"
+    },
+    "open-wishlist": {
+      "suggested_key": { "default": "Alt+Shift+W" },
+      "description": "__MSG_cmdOpenWishlist__"
+    },
+    "open-itad": {
+      "suggested_key": { "default": "Alt+Shift+D" },
+      "description": "__MSG_cmdOpenItad__"
+    }
+  },
+
+  "permissions": [
+    "storage",
+    "alarms",
+    "contextMenus",
+    "notifications"
+  ],
+
+  "host_permissions": [
+    "https://*.steampowered.com/*",
+    "https://*.steamcommunity.com/*",
+    "https://api.isthereanydeal.com/*",
+    "https://*.protondb.com/*",
+    "https://api.steampowered.com/*",
+    "https://open.er-api.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": ["https://store.steampowered.com/*", "https://steamcommunity.com/*"],
+      "js": ["src/content/page-bridge.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://store.steampowered.com/*", "https://steamcommunity.com/*"],
+      "js": [
+        "src/lib/utils.js",
+        "src/lib/storage.js",
+        "src/lib/targets.js",
+        "src/lib/migrate.js",
+        "src/lib/currency.js",
+        "src/lib/wallet-rules.js",
+        "src/lib/api.js",
+        "src/lib/market.js",
+        "src/lib/itad.js",
+        "src/lib/prices.js",
+        "src/lib/chart.js",
+        "src/lib/notes.js",
+        "src/lib/i18n.js",
+        "src/lib/health.js",
+        "src/content/common.js"
+      ],
+      "css": ["src/styles/injected.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://store.steampowered.com/app/*", "https://store.steampowered.com/sub/*", "https://store.steampowered.com/bundle/*"],
+      "js": [
+        "src/lib/playtime.js",
+        "src/lib/review-sample.js",
+        "src/content/app/core.js",
+        "src/content/app/prices.js",
+        "src/content/app/info.js",
+        "src/content/app/reviews.js",
+        "src/content/app/friends.js",
+        "src/content/app.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://store.steampowered.com/search/*", "https://store.steampowered.com/specials*", "https://store.steampowered.com/sale/*"],
+      "js": ["src/content/search.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://store.steampowered.com/wishlist/*", "https://store.steampowered.com/dynamicstore/*"],
+      "js": ["src/lib/playtime.js", "src/lib/wishlist.js", "src/content/wishlist.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://steamcommunity.com/market/*"],
+      "js": ["src/lib/ledger.js", "src/content/market.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/id/*/inventory*",
+        "https://steamcommunity.com/profiles/*/inventory*",
+        "https://steamcommunity.com/my/inventory*"
+      ],
+      "js": ["src/lib/sell-calc.js", "src/content/sell-desk.js", "src/content/inventory.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/id/*",
+        "https://steamcommunity.com/profiles/*",
+        "https://steamcommunity.com/groups/*"
+      ],
+      "js": ["src/content/profile.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/id/*/games*",
+        "https://steamcommunity.com/profiles/*/games*"
+      ],
+      "js": ["src/lib/library-stats.js", "src/content/library.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/id/*/badges*",
+        "https://steamcommunity.com/profiles/*/badges*"
+      ],
+      "js": ["src/content/badges.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/app/*/discussions/*",
+        "https://steamcommunity.com/discussions/*"
+      ],
+      "js": ["src/content/discussions.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/tradeoffer/*",
+        "https://steamcommunity.com/trade/*"
+      ],
+      "js": ["src/lib/trade-summary.js", "src/content/tradeoffer.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
